@@ -1,3 +1,26 @@
+:root {
+  /* Base colors */
+  --color-dark-blue: #003056;
+  --color-primary-blue: #04518c;
+  --color-accent-blue: #00a1d9;
+  --color-teal: #47d9bf;
+  --color-yellow: #f2d03b;
+
+  /* Darker shades */
+  --color-dark-blue-900: #001a30;
+  --color-dark-blue-800: #002340;
+  --color-primary-blue-dark: #032d52;
+  --color-accent-blue-dark: #007399;
+  --color-teal-dark: #2fb89f;
+
+  /* Lighter tints */
+  --color-dark-blue-600: #004875;
+  --color-primary-blue-light: #0670bf;
+  --color-accent-blue-light: #33b8e5;
+  --color-teal-light: #6ee3cf;
+  --color-yellow-light: #f5dc6b;
+}
+
 * {
   margin: 0;
   padding: 0;

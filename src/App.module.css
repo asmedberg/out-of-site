@@ -1,19 +1,12 @@
-:root {
-  --hue-one: 248;
-  --default-one: hsl(var(--hue-one), 70%, 50%);
-  --light-one: hsl(var(--hue-one), 100%, 75%);
-  --dark-one: hsl(var(--hue-one), 43%, 9%);
-
-  --hue-two: 197;
-  --default-two: hsl(var(--hue-two), 73%, 50%);
-  --light-two: hsl(var(--hue-two), 100%, 80%);
-  --dark-two: hsl(var(--hue-two), 73%, 10%);
-}
-
 .container {
   position: relative;
   min-height: 100vh;
-  background: linear-gradient(175deg, #000 5%, var(--dark-one) 33%, var(--dark-two) 66%, #000 100%);
+  background: linear-gradient(
+    135deg,
+    var(--color-dark-blue-900) 0%,
+    var(--color-dark-blue-800) 50%,
+    var(--color-dark-blue-900) 100%
+  );
   color: white;
   overflow-x: hidden;
 }
@@ -21,10 +14,6 @@
 .cursorGlow {
   position: fixed;
   inset: 0;
-  z-index: 1;
-  opacity: 0.3;
-  transition: background 0.3s ease;
-  pointer-events: none;
 }
 
 .content {
@@ -50,7 +39,7 @@
 }
 
 .logoAccent {
-  color: var(--default-two);
+  color: var(--color-accent-blue);
 }
 
 .nav {
@@ -65,7 +54,7 @@
 }
 
 .nav a:hover {
-  color: var(--default-two);
+  color: var(--color-teal);
 }
 
 /* Hero Section */
@@ -87,13 +76,13 @@
 }
 
 .titleAccent {
-  color: var(--default-two);
+  color: var(--color-teal);
 }
 
 .heroDescription {
   margin-bottom: 2rem;
   font-size: 1.25rem;
-  color: #ededed;
+  color: #d1d5db;
   line-height: 1.7;
 }
 
@@ -107,7 +96,7 @@
   display: inline-block;
   padding: 0.875rem 2rem;
   border-radius: 0.5rem;
-  background: var(--default-two);
+  background: var(--color-accent-blue);
   color: white;
   font-weight: 600;
   text-decoration: none;
@@ -115,7 +104,7 @@
 }
 
 .primaryButton:hover {
-  background: hsl(var(--hue-two), 85%, 65%);
+  background: var(--color-primary-blue);
   transform: scale(1.05);
 }
 
@@ -123,7 +112,7 @@
   display: inline-block;
   padding: 0.875rem 2rem;
   border-radius: 0.5rem;
-  border: 2px solid var(--default-two);
+  border: 2px solid var(--color-teal);
   color: white;
   font-weight: 600;
   text-decoration: none;
@@ -131,7 +120,7 @@
 }
 
 .secondaryButton:hover {
-  background: var(--default-two);
+  background: rgba(71, 217, 191, 0.1);
 }
 
 .socialLinks {
@@ -140,11 +129,11 @@
 }
 
 .socialLinks a {
+  position: relative;
   color: white;
   text-decoration: none;
   font-size: 0.875rem;
   transition: color 0.3s ease;
-  position: relative;
 }
 
 .socialLinks a::after {
@@ -154,12 +143,12 @@
   left: 0;
   width: 0;
   height: 2px;
-  background: var(--default-two);
+  background: var(--color-teal);
   transition: width 0.3s ease;
 }
 
 .socialLinks a:hover {
-  color: var(--default-two);
+  color: var(--color-teal);
 }
 
 .socialLinks a:hover::after {
@@ -172,10 +161,11 @@
 }
 
 .imagePlaceholder {
-  aspect-ratio: 1;
-  border-radius: 1.5rem;
-  background: linear-gradient(135deg, var(--dark-two) 0%, var(--default-one) 100%);
   position: relative;
+  aspect-ratio: 1;
+  padding: 1.5rem;
+  border-radius: 1.5rem;
+  background: linear-gradient(135deg, var(--color-accent-blue) 0%, var(--color-teal) 100%);
   overflow: hidden;
   transition: transform 0.5s ease;
 }
@@ -184,31 +174,11 @@
   transform: rotate(3deg);
 }
 
-.placeholderIcon {
-  position: absolute;
-  inset: 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 8rem;
-  opacity: 0.2;
-}
-
-.placeholderText {
-  position: absolute;
-  bottom: 1.5rem;
-  left: 1.5rem;
-  right: 1.5rem;
-  background: rgba(0, 0, 0, 0.3);
-  backdrop-filter: blur(10px);
-  border-radius: 0.75rem;
-  padding: 1rem;
-}
-
-.placeholderText p {
-  font-size: 0.875rem;
-  color: #ededed;
-  margin: 0;
+.imagePlaceholder > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
 }
 
 /* Skills Section */
@@ -217,13 +187,13 @@
 }
 
 .sectionTitle {
+  margin-bottom: 3rem;
   font-size: 2.5rem;
   font-weight: 700;
-  margin-bottom: 3rem;
 }
 
 .titleSlash {
-  color: var(--default-two);
+  color: var(--color-teal);
 }
 
 .skillsGrid {
@@ -233,24 +203,25 @@
 }
 
 .skillCard {
-  background: trasnparent;
-  backdrop-filter: blur(10px);
+  padding: 1.5rem;
   border-radius: 1rem;
-  padding: 1rem 1rem 1.25rem;
-  border: 1px solid var(--default-two);
+  border: 1px solid rgba(0, 161, 217, 0.3);
+  background: rgba(0, 48, 86, 0.4);
+  backdrop-filter: blur(10px);
   transition: all 0.3s ease;
 }
 
 .skillCard:hover {
-  background: var(--dark-two);
+  background: rgba(4, 81, 140, 0.3);
+  border-color: var(--color-teal);
   transform: scale(1.05);
 }
 
 .skillCategory {
-  color: #fff;
   font-weight: 600;
   margin-bottom: 1rem;
   font-size: 1rem;
+  color: var(--color-teal);
 }
 
 .skillTags {
@@ -260,19 +231,20 @@
 }
 
 .skillTag {
-  background: var(--default-two);
   padding: 0.375rem 0.75rem;
   border-radius: 9999px;
+  border: 1px solid rgba(71, 217, 191, 0.2);
+  background: rgba(0, 161, 217, 0.25);
   font-size: 0.875rem;
 }
 
 /* About Section */
 .aboutSection {
   margin-bottom: 8rem;
-  background: linear-gradient(95deg, var(--dark-one), var(--dark-two));
-  border-radius: 1.5rem;
   padding: 3rem;
-  border: 1px solid rgba(168, 85, 247, 0.2);
+  border-radius: 1.5rem;
+  border: 1px solid rgba(0, 161, 217, 0.3);
+  background: linear-gradient(to right, rgba(3, 45, 82, 0.4), rgba(0, 115, 153, 0.3));
 }
 
 .aboutContent {
@@ -280,16 +252,16 @@
 }
 
 .aboutTitle {
+  margin-bottom: 1.5rem;
   font-size: 2.5rem;
   font-weight: 700;
-  margin-bottom: 1.5rem;
 }
 
 .aboutText {
-  font-size: 1.25rem;
-  color: #d1d5db;
-  line-height: 1.7;
   margin-bottom: 1.5rem;
+  font-size: 1.25rem;
+  line-height: 1.7;
+  color: #d1d5db;
 }
 
 /* CTA Section */
@@ -299,40 +271,40 @@
 }
 
 .ctaTitle {
+  margin-bottom: 1rem;
   font-size: 3rem;
   font-weight: 700;
-  margin-bottom: 1rem;
 }
 
 .ctaDescription {
+  margin-bottom: 2rem;
   font-size: 1.25rem;
   color: #d1d5db;
-  margin-bottom: 2rem;
 }
 
 .ctaButton {
-  background: var(--default-two);
-  color: white;
+  display: inline-block;
   padding: 1rem 3rem;
   border-radius: 0.5rem;
+  background: var(--color-accent-blue);
   font-weight: 600;
   font-size: 1.125rem;
   text-decoration: none;
-  display: inline-block;
+  color: white;
   transition: all 0.3s ease;
 }
 
 .ctaButton:hover {
-  background: hsl(var(--hue-two), 85%, 65%);
+  background: var(--color-primary-blue);
   transform: scale(1.05);
 }
 
 /* Footer */
 .footer {
-  text-align: center;
   padding: 2rem 0;
+  border-top: 1px solid rgba(0, 161, 217, 0.2);
+  text-align: center;
   color: #9ca3af;
-  border-top: 1px solid var(--dark-two);
 }
 
 /* Responsive */

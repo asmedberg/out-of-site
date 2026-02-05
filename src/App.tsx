@@ -27,7 +27,7 @@ function App() {
       <div
         className={styles.cursorGlow}
         style={{
-          background: `radial-gradient(600px circle at ${mousePos.x}px ${mousePos.y}px, var(--default-one), transparent 40%)`
+          background: `radial-gradient(600px circle at ${mousePos.x}px ${mousePos.y}px, rgba(0, 161, 217, 0.15), transparent 40%)`
         }}
       />
 
@@ -79,10 +79,7 @@ function App() {
 
           <div className={styles.heroImage}>
             <div className={styles.imagePlaceholder}>
-              <span className={styles.placeholderIcon}>👨‍💻</span>
-              <div className={styles.placeholderText}>
-                <p>Upload your photo here</p>
-              </div>
+              <img src="/profile-hoodie.jpg" width="358" height="358" alt="It's me laughing while wearing a hoodie" />
             </div>
           </div>
         </section>

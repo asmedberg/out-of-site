@@ -4,9 +4,9 @@ import styles from "./projects.module.css";
 
 export default function Projects() {
   const [selectedProject, setSelectedProject] = useState<number | null>(null);
-  const [filter, setFilter] = useState<string>("all");
+  // const [filter, setFilter] = useState<string>("all");
 
-  const filteredProjects = filter === "all" ? projects : projects.filter(p => p.category === filter);
+  // const filteredProjects = filter === "all" ? projects : projects.filter(p => p.category === filter);
 
   return (
     <>
@@ -15,7 +15,7 @@ export default function Projects() {
           <h2 className={styles.sectionTitle}>
             <span className={styles.titleSlash}>//</span> Selected Work
           </h2>
-          <div className={styles.filterButtons}>
+          {/* <div className={styles.filterButtons}>
             <button
               className={filter === "all" ? styles.filterActive : styles.filterButton}
               onClick={() => setFilter("all")}
@@ -34,14 +34,28 @@ export default function Projects() {
             >
               Personal
             </button>
-          </div>
+          </div> */}
         </div>
 
         <div className={styles.projectsGrid}>
-          {filteredProjects.map(project => (
+          {projects.map(project => (
             <div key={project.id} className={styles.projectCard} onClick={() => setSelectedProject(project.id)}>
               <div className={styles.projectThumbnail}>
-                <span className={styles.projectIcon}>{project.thumbnail}</span>
+                <span className={styles.projectImage}>
+                  {project.video ? (
+                    <video
+                      src={project.video}
+                      className={styles.projectVideo}
+                      playsInline={true}
+                      autoPlay={true}
+                      loop={true}
+                      muted={true}
+                      controls={false}
+                    />
+                  ) : (
+                    <img src={project.thumbnail} className={styles.projectImage} alt="Project Thumbnail" />
+                  )}
+                </span>
                 <div className={styles.projectOverlay}>
                   <span>View Details</span>
                 </div>
@@ -75,7 +89,10 @@ export default function Projects() {
               return (
                 <>
                   <div className={styles.modalHeader}>
-                    <span className={styles.modalIcon}>{project.thumbnail}</span>
+                    <div className={styles.modalImage}>
+                      <img src={project.thumbnail} className={styles.projectImage} alt="Project Thumbnail" />
+                    </div>
+                    {/* <span className={styles.modalIcon}>{project.thumbnail}</span> */}
                     <div>
                       <h2 className={styles.modalTitle}>{project.title}</h2>
                       <p className={styles.modalRole}>{project.role}</p>
@@ -100,18 +117,20 @@ export default function Projects() {
                         ))}
                       </div>
                     </div>
-                    {project.isNDA && <p className={styles.ndaNote}>* Source code not available due to NDA</p>}
+                    {project.isPrivate && (
+                      <p className={styles.ndaNote}>* Source code not available due to private repo</p>
+                    )}
                     <div className={styles.modalLinks}>
                       {project.url && (
                         <a href={project.url} target="_blank" rel="noopener noreferrer" className={styles.modalLink}>
                           Visit Site →
                         </a>
                       )}
-                      {project.github && (
+                      {/* {project.github && (
                         <a href={project.github} target="_blank" rel="noopener noreferrer" className={styles.modalLink}>
                           View Code →
                         </a>
-                      )}
+                      )} */}
                     </div>
                   </div>
                 </>

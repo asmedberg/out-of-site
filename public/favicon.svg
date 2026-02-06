@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Background circle (optional, remove if you want transparent) -->
+  <circle cx="50" cy="50" r="50" fill="#003056"/>
+
+  <!-- Central circle -->
+  <circle cx="50" cy="50" r="18" fill="#47D9BF"/>
+
+  <!-- Orbital path (ellipse for perspective) -->
+  <ellipse cx="50" cy="50" rx="35" ry="20" fill="none" stroke="#00A1D9" stroke-width="2" opacity="0.6" />
+
+  <!-- Orbiting object -->
+  <circle cx="85" cy="50" r="5" fill="#F2D03B">
+    <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 50 50" to="360 50 50" dur="3s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Second orbital ring at different angle -->
+  <ellipse cx="50" cy="50" rx="35" ry="20" fill="none" stroke="#04518C" stroke-width="1.5" opacity="0.4" transform="rotate(60 50 50)" />
+</svg>

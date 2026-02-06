@@ -1,0 +1,20 @@
+.container {
+  position: relative;
+  min-height: 100vh;
+  background: linear-gradient(
+    135deg,
+    var(--color-dark-blue-900) 0%,
+    var(--color-dark-blue-800) 50%,
+    var(--color-dark-blue-900) 100%
+  );
+  color: white;
+  overflow-x: hidden;
+}
+
+.content {
+  position: relative;
+  z-index: 10;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+}

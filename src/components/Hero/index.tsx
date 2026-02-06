@@ -1,0 +1,43 @@
+import styles from "./hero.module.css";
+
+export default function Hero() {
+  return (
+    <section className={styles.hero}>
+      <div className={styles.heroText}>
+        <h1 className={styles.heroTitle}>
+          Building
+          <span className={styles.titleAccent}>Interactive</span>
+          <span>Experiences</span>
+        </h1>
+        <p className={styles.heroDescription}>
+          Web developer & creative technologist crafting digital experiences at the intersection of code and creativity.
+        </p>
+        <div className={styles.heroButtons}>
+          <a href="mailto:asmedberg@gmail.com" className={styles.primaryButton}>
+            Let's Talk →
+          </a>
+          <a href="#work" className={styles.secondaryButton}>
+            View Work
+          </a>
+        </div>
+        <div className={styles.socialLinks}>
+          <a href="https://github.com/asmedberg" target="_blank" rel="noopener noreferrer">
+            GitHub
+          </a>
+          <a href="https://www.linkedin.com/in/asmedberg/" target="_blank" rel="noopener noreferrer">
+            LinkedIn
+          </a>
+          <a href="https://codepen.io/iamsmed" target="_blank" rel="noopener noreferrer">
+            CodePen
+          </a>
+        </div>
+      </div>
+
+      <div className={styles.heroImage}>
+        <div className={styles.imagePlaceholder}>
+          <img src="/profile-hoodie.jpg" width="358" height="358" alt="It's me laughing while wearing a hoodie" />
+        </div>
+      </div>
+    </section>
+  );
+}

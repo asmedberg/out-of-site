@@ -1,0 +1,333 @@
+.projectsSection {
+  margin-bottom: 8rem;
+}
+
+.projectsHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.titleSlash {
+  color: var(--color-teal);
+}
+
+.filterButtons {
+  display: flex;
+  gap: 1rem;
+}
+
+.filterButton,
+.filterActive {
+  padding: 0.5rem 1.5rem;
+  border-radius: 0.5rem;
+  border: 1px solid rgba(0, 161, 217, 0.3);
+  background: transparent;
+  font-weight: 500;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.filterButton:hover {
+  border-color: var(--color-accent-blue);
+  background: rgba(0, 161, 217, 0.1);
+}
+
+.filterActive {
+  border-color: var(--color-accent-blue);
+  background: var(--color-accent-blue);
+}
+
+.projectsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 2rem;
+}
+
+.projectCard {
+  border-radius: 1rem;
+  border: 1px solid rgba(0, 161, 217, 0.3);
+  background: rgba(0, 48, 86, 0.4);
+  overflow: hidden;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.projectCard:hover {
+  border-color: var(--color-teal);
+  box-shadow: 0 12px 24px rgba(0, 161, 217, 0.2);
+  transform: translateY(-8px);
+}
+
+.projectThumbnail {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 16 / 10;
+  padding: 0.5rem 0.5rem 0;
+  background: linear-gradient(135deg, var(--color-primary-blue-dark) 0%, var(--color-accent-blue-dark) 100%);
+  overflow: hidden;
+}
+
+.projectIcon {
+  font-size: 4rem;
+  opacity: 0.3;
+  transition: all 0.3s ease;
+}
+
+.projectCard:hover .projectIcon {
+  opacity: 0.5;
+  transform: scale(1.2);
+}
+
+.projectImage,
+.projectVideo {
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+}
+
+.projectOverlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 26, 48, 0.9);
+  font-weight: 600;
+  color: var(--color-teal);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.projectCard:hover .projectOverlay {
+  opacity: 1;
+}
+
+.projectInfo {
+  padding: 1.5rem;
+}
+
+.projectTitle {
+  margin-bottom: 0.5rem;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--color-teal-light);
+}
+
+.projectDescription {
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: #d1d5db;
+}
+
+.projectTags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.projectTag {
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  border: 1px solid rgba(71, 217, 191, 0.2);
+  background: rgba(0, 161, 217, 0.2);
+  font-size: 0.75rem;
+}
+
+/* Modal */
+.modal {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  background: rgba(0, 26, 48, 0.95);
+  backdrop-filter: blur(10px);
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.modalContent {
+  position: relative;
+  max-width: 700px;
+  width: 100%;
+  max-height: 90vh;
+  border-radius: 1.5rem;
+  border: 1px solid rgba(0, 161, 217, 0.3);
+  background: linear-gradient(135deg, var(--color-dark-blue-800) 0%, var(--color-primary-blue-dark) 100%);
+  overflow-y: auto;
+  animation: slideUp 0.3s ease;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.modalClose {
+  position: absolute;
+  top: 1.5rem;
+  right: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  border: 1px solid rgba(71, 217, 191, 0.3);
+  background: rgba(0, 161, 217, 0.2);
+  font-size: 1.25rem;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.modalClose:hover {
+  border-color: var(--color-teal);
+  background: var(--color-accent-blue);
+  transform: rotate(90deg);
+}
+
+.modalHeader {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 2.5rem 2.5rem 1.5rem;
+  border-bottom: 1px solid rgba(0, 161, 217, 0.2);
+}
+
+.modalHeader > .modalImage {
+  flex-basis: 40%;
+}
+
+.modalIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  border-radius: 1rem;
+  background: linear-gradient(135deg, var(--color-accent-blue) 0%, var(--color-teal) 100%);
+  font-size: 3rem;
+}
+
+.modalTitle {
+  margin-bottom: 0.25rem;
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--color-teal-light);
+}
+
+.modalRole {
+  font-size: 0.9rem;
+  color: var(--color-accent-blue-light);
+}
+
+.modalBody {
+  padding: 2rem 2.5rem 2.5rem;
+}
+
+.modalSection {
+  margin-bottom: 2rem;
+}
+
+.modalSection h3 {
+  margin-bottom: 0.75rem;
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-teal);
+}
+
+.modalSection p {
+  line-height: 1.7;
+  color: #d1d5db;
+  text-wrap: pretty;
+}
+
+.ndaNote {
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(0, 161, 217, 0.2);
+  font-size: 0.85rem;
+  font-style: italic;
+  color: #9ca3af;
+}
+
+.modalLinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.modalLink {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  background: var(--color-accent-blue);
+  font-weight: 600;
+  text-decoration: none;
+  color: white;
+  transition: all 0.3s ease;
+}
+
+.modalLink:hover {
+  background: var(--color-primary-blue);
+  transform: translateX(4px);
+}
+
+@media (max-width: 768px) {
+  .projectsHeader {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .projectsGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .modalContent {
+    margin: 1rem;
+  }
+
+  .modalHeader {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 2rem 1.5rem 1.5rem;
+  }
+
+  .modalBody {
+    padding: 1.5rem;
+  }
+
+  .modalLinks {
+    flex-direction: column;
+  }
+
+  .modalLink {
+    text-align: center;
+  }
+}

@@ -1,3 +1,4 @@
+import { Analytics } from "@vercel/analytics/react";
 import Cursor from "./components/Cursor";
 import Header from "./components/Header";
 import Hero from "./components/Hero";
@@ -21,6 +22,7 @@ function App() {
         <CTA />
         <Footer />
       </div>
+      <Analytics />
     </div>
   );
 }

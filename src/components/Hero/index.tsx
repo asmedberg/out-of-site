@@ -36,7 +36,7 @@ export default function Hero() {
 
       <div className={styles.heroImage}>
         <div className={styles.imagePlaceholder}>
-          <img src="/profile-hoodie.jpg" width="358" height="358" alt="It's me laughing while wearing a hoodie" />
+          <img src="/profile-outside.jpg" width="576" height="576" alt="It's me outside a coffee shop." />
         </div>
       </div>
     </section>

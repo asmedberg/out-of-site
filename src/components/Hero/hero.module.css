@@ -24,6 +24,7 @@
   font-size: 1.25rem;
   color: #d1d5db;
   line-height: 1.7;
+  text-wrap: pretty;
 }
 
 .heroButtons {

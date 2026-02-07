@@ -10,7 +10,8 @@ export default function Hero() {
           <span>Experiences</span>
         </h1>
         <p className={styles.heroDescription}>
-          Web developer & creative technologist crafting digital experiences at the intersection of code and creativity.
+          Hi! I&apos;m Adam. Web Developer &amp; Creative Technologist crafting digital experiences at the intersection
+          of code and creativity.
         </p>
         <div className={styles.heroButtons}>
           <a href="mailto:asmedberg@gmail.com" className={styles.primaryButton}>

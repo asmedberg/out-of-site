@@ -4,9 +4,6 @@ import styles from "./projects.module.css";
 
 export default function Projects() {
   const [selectedProject, setSelectedProject] = useState<number | null>(null);
-  // const [filter, setFilter] = useState<string>("all");
-
-  // const filteredProjects = filter === "all" ? projects : projects.filter(p => p.category === filter);
 
   return (
     <>
@@ -15,26 +12,6 @@ export default function Projects() {
           <h2 className={styles.sectionTitle}>
             <span className={styles.titleSlash}>//</span> Selected Work
           </h2>
-          {/* <div className={styles.filterButtons}>
-            <button
-              className={filter === "all" ? styles.filterActive : styles.filterButton}
-              onClick={() => setFilter("all")}
-            >
-              All
-            </button>
-            <button
-              className={filter === "client" ? styles.filterActive : styles.filterButton}
-              onClick={() => setFilter("client")}
-            >
-              Client Work
-            </button>
-            <button
-              className={filter === "personal" ? styles.filterActive : styles.filterButton}
-              onClick={() => setFilter("personal")}
-            >
-              Personal
-            </button>
-          </div> */}
         </div>
 
         <div className={styles.projectsGrid}>
@@ -90,9 +67,20 @@ export default function Projects() {
                 <>
                   <div className={styles.modalHeader}>
                     <div className={styles.modalImage}>
-                      <img src={project.thumbnail} className={styles.projectImage} alt="Project Thumbnail" />
+                      {project.video ? (
+                        <video
+                          src={project.video}
+                          className={styles.projectVideo}
+                          playsInline={true}
+                          autoPlay={true}
+                          loop={true}
+                          muted={true}
+                          controls={false}
+                        />
+                      ) : (
+                        <img src={project.thumbnail} className={styles.projectImage} alt="Project Thumbnail" />
+                      )}
                     </div>
-                    {/* <span className={styles.modalIcon}>{project.thumbnail}</span> */}
                     <div>
                       <h2 className={styles.modalTitle}>{project.title}</h2>
                       <p className={styles.modalRole}>{project.role}</p>

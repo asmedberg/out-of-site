@@ -6,13 +6,20 @@ export default function About() {
       <div className={styles.aboutContent}>
         <h2 className={styles.aboutTitle}>A bit about me</h2>
         <p className={styles.aboutText}>
-          I build interactive experiences on the web and beyond. With a background in design and a passion for creative
-          technology, I love exploring the intersection of code and creativity. Whether that&apos;s a beautifully
-          animated interface or a real-time generative installation.
+          I&apos;m a front end web developer based in Portland, OR with 5+ years of experience building production web
+          apps, interactive installations, and full-stack platforms. I have a background in design and a genuine love
+          for creative coding. Whether that&apos;s a real-time generative experience, a polished animated interface, or
+          a well-crafted e-commerce build.
         </p>
+
         <p className={styles.aboutText}>
-          Currently available for full-time opportunities or freelance projects. Let&apos;s create something amazing
-          together.
+          I&apos;ve spent most of my career in the events industry, shipping projects for clients like adidas, Daimler
+          Truck North America, and KinderCare using React, Next.js, TypeScript, and whatever else the project calls for.
+        </p>
+
+        <p className={styles.aboutText}>
+          Currently open to full-time opportunities and freelance projects. If you have something interesting in mind,
+          let&apos;s talk.
         </p>
       </div>
     </section>

@@ -1,6 +1,20 @@
 export const projects = [
   {
     id: 1,
+    title: "Pixel Drift",
+    category: "freelance",
+    tags: ["Next.js", "Socket.IO", "TouchDesigner", "Docker", "nginx"],
+    thumbnail: "https://ik.imagekit.io/dn26es5ww5/wlf-still.jpg",
+    video: "https://ik.imagekit.io/dn26es5ww5/wlf-2026.mp4",
+    description: "Real-time interactive installation for Portland Winter Lights Festival 2026",
+    role: "Developer",
+    challenge:
+      "Built a full-stack interactive experience for a live event featuring two audience-facing interfaces: an objects interaction screen and a real-time AI queue system with a multi-step user flow. The app communicated with TouchDesigner for backend visual processing via Socket.IO, with geographic access control enforced through nginx GeoIP and geolocation APIs. Deployed on DigitalOcean using Docker and nginx with SSL.",
+    url: "https://pdxwlf.forgoodandco.com",
+    isPrivate: false
+  },
+  {
+    id: 2,
     title: "Agency Site Rebuild",
     category: "client",
     tags: ["Next.js", "Sanity.io", "CSS", "Figma"],
@@ -12,7 +26,7 @@ export const projects = [
     isPrivate: true
   },
   {
-    id: 2,
+    id: 3,
     title: "Mix Hunter",
     category: "client",
     tags: ["TouchDesigner", "Python", "Audio Reactive", "OSC", "Installation"],
@@ -23,7 +37,7 @@ export const projects = [
     challenge: "Create an interactive and immersive experience to demostrate agency capabilities."
   },
   {
-    id: 3,
+    id: 4,
     title: "Documentary Release",
     category: "client",
     tags: ["Next.js", "TailwindCSS", "Figma"],
@@ -36,7 +50,7 @@ export const projects = [
     isPrivate: true
   },
   {
-    id: 4,
+    id: 5,
     title: "Event Promotion",
     category: "client",
     tags: ["Next.js", "CSS", "Figma"],
@@ -49,7 +63,7 @@ export const projects = [
     isPrivate: true
   },
   {
-    id: 5,
+    id: 6,
     title: "Live Playout",
     category: "client",
     tags: ["Next.js", "TailwindCSS", "Live Interaction", "Gamification"],

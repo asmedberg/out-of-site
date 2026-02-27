@@ -92,6 +92,11 @@
   height: 100%;
 }
 
+.projectVideo {
+  transform: translateZ(0);
+  will-change: transform;
+}
+
 .projectOverlay {
   position: absolute;
   inset: 0;

@@ -5,7 +5,7 @@ export const projects = [
     category: "freelance",
     tags: ["Next.js", "Socket.IO", "TouchDesigner", "Docker", "nginx"],
     thumbnail: "https://ik.imagekit.io/dn26es5ww5/wlf-still.jpg",
-    video: "https://ik.imagekit.io/dn26es5ww5/wlf-2026.mp4",
+    video: "https://ik.imagekit.io/dn26es5ww5/wlf-2026-resize.webm",
     description: "Real-time interactive installation for Portland Winter Lights Festival 2026",
     role: "Developer",
     challenge:
@@ -31,7 +31,7 @@ export const projects = [
     category: "client",
     tags: ["TouchDesigner", "Python", "Audio Reactive", "OSC", "Installation"],
     thumbnail: "/mixhunter-start-screen.jpg",
-    video: "https://ik.imagekit.io/dn26es5ww5/mix-hunter-game-play.mov/ik-video.mp4",
+    video: "https://ik.imagekit.io/dn26es5ww5/mix-hunter-play-resize.webm",
     description: "A game to demostrate capabilities",
     role: "Creative Technologist",
     challenge: "Create an interactive and immersive experience to demostrate agency capabilities."

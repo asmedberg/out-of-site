@@ -1,5 +1,4 @@
 import { Analytics } from "@vercel/analytics/react";
-import P5Orbits from "./components/P5Orbits";
 import Cursor from "./components/Cursor";
 import Header from "./components/Header";
 import Hero from "./components/Hero";
@@ -13,7 +12,6 @@ import styles from "./App.module.css";
 function App() {
   return (
     <div className={styles.container}>
-      <P5Orbits />
       <Cursor />
       <div className={styles.content}>
         <Header />

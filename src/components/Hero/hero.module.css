@@ -101,21 +101,71 @@
   position: relative;
 }
 
-.imagePlaceholder {
+@property --color-step-one {
+  sytnax: "<color>";
+  inherits: true;
+  initial-value: var(--color-accent-blue-dark);
+}
+
+@property --color-step-two {
+  sytnax: "<color>";
+  inherits: true;
+  initial-value: var(--color-dark-blue-600);
+}
+
+@property --color-step-three {
+  sytnax: "<color>";
+  inherits: true;
+  initial-value: var(--color-yellow);
+}
+
+.image {
+  --color-step-one: var(--color-accent-blue-dark);
+  --color-step-two: var(--color-dark-blue-600);
+  --color-step-three: var(--color-yellow);
+
+  --x-offset: 10;
+  --y-offset: 10;
+
   position: relative;
   aspect-ratio: 1;
   padding: 1.5rem;
   border-radius: 1.5rem;
-  background: linear-gradient(135deg, var(--color-accent-blue) 0%, var(--color-teal) 100%);
+  background: var(--color-teal-dark);
+  /* background: linear-gradient(135deg, var(--color-accent-blue) 0%, var(--color-teal) 100%); */
   overflow: hidden;
-  transition: transform 0.5s ease;
+  /* transform-style: preserve-3d; */
+  /* transition: transform 0.5s linear; */
+  filter: drop-shadow(calc(var(--x-offset) * 0.9px) calc(var(--y-offset) * 0.9px) 0px var(--color-step-one))
+    drop-shadow(calc(var(--x-offset) * 0.95px) calc(var(--y-offset) * 0.95px) 0px var(--color-step-two))
+    drop-shadow(calc(var(--x-offset) * 1px) calc(var(--y-offset) * 1px) 0px var(--color-step-three));
+  /* animation: shadowColors 0.5s infinite linear; */
 }
 
-.imagePlaceholder:hover {
+@keyframes shadowColors {
+  0%,
+  100% {
+    --color-step-one: var(--color-accent-blue-dark);
+    --color-step-two: var(--color-dark-blue-600);
+    --color-step-three: var(--color-yellow);
+  }
+  33% {
+    --color-step-one: var(--color-yellow);
+    --color-step-two: var(--color-accent-blue-dark);
+    --color-step-three: var(--color-dark-blue-600);
+  }
+  66% {
+    --color-step-one: var(--color-dark-blue-600);
+    --color-step-two: var(--color-yellow);
+    --color-step-three: var(--color-accent-blue-dark);
+  }
+}
+
+/* .image:hover {
   transform: rotate(3deg);
-}
+} */
 
-.imagePlaceholder > img {
+.image > img {
   width: 100%;
   height: 100%;
   object-fit: cover;

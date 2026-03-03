@@ -1,24 +1,23 @@
 :root {
   /* Base colors */
-  --color-dark-blue: #003056;
-  --color-primary-blue: #04518c;
-  --color-accent-blue: #00a1d9;
+  --color-primary: #04518c;
+  --color-accent: #00a1d9;
   --color-teal: #47d9bf;
   --color-yellow: #f2d03b;
 
   /* Darker shades */
-  --color-dark-blue-900: #001a30;
-  --color-dark-blue-800: #002340;
-  --color-primary-blue-dark: #032d52;
-  --color-accent-blue-dark: #007399;
-  --color-teal-dark: #2fb89f;
+  --color-primary-dark: color-mix(in srgb, var(--color-primary) 100%, #000 30%);
+  --color-accent-dark: color-mix(in srgb, var(--color-accent) 100%, #000 30%);
+  --color-teal-dark: color-mix(in srgb, var(--color-teal) 100%, #000 30%);
+  --color-yellow-dark: color-mix(in srgb, var(--color-yellow) 100%, #000 30%);
 
-  /* Lighter tints */
-  --color-dark-blue-600: #004875;
-  --color-primary-blue-light: #0670bf;
-  --color-accent-blue-light: #33b8e5;
-  --color-teal-light: #6ee3cf;
-  --color-yellow-light: #f5dc6b;
+  /* Lighter shades */
+  --color-primary-light: color-mix(in srgb, var(--color-primary) 100%, #fff 30%);
+  --color-accent-light: color-mix(in srgb, var(--color-accent) 100%, #fff 30%);
+  --color-teal-light: color-mix(in srgb, var(--color-teal) 100%, #fff 30%);
+  --color-yellow-light: color-mix(in srgb, var(--color-yellow) 100%, #fff 30%);
+
+  --border-color: color-mix(in srgb, var(--color-accent-light) 20%, transparent 80%);
 }
 
 * {

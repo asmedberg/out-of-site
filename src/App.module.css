@@ -1,12 +1,10 @@
 .container {
+  --color-start: color-mix(in srgb, var(--color-primary) 100%, #000 60%);
+  --color-end: color-mix(in srgb, var(--color-primary) 100%, #000 20%);
+
   position: relative;
   min-height: 100vh;
-  background: linear-gradient(
-    135deg,
-    var(--color-dark-blue-900) 0%,
-    var(--color-dark-blue-800) 50%,
-    var(--color-dark-blue-900) 100%
-  );
+  background: linear-gradient(135deg, var(--color-start) 0%, var(--color-end) 50%, var(--color-start) 100%);
   color: white;
   overflow-x: hidden;
 }

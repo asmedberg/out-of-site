@@ -18,7 +18,7 @@ export default function Projects() {
           {projects.map(project => (
             <div key={project.id} className={styles.projectCard} onClick={() => setSelectedProject(project.id)}>
               <div className={styles.projectThumbnail}>
-                <span className={styles.projectImage}>
+                <span className={styles.projectMedia}>
                   {project.video ? (
                     <video
                       src={project.video}

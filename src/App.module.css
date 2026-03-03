@@ -1,6 +1,6 @@
 .container {
-  --color-start: color-mix(in srgb, var(--color-primary) 100%, #000 60%);
-  --color-end: color-mix(in srgb, var(--color-primary) 100%, #000 20%);
+  --color-start: color-mix(in srgb, var(--color-primary), #000 70%);
+  --color-end: color-mix(in srgb, var(--color-primary), #000);
 
   position: relative;
   min-height: 100vh;

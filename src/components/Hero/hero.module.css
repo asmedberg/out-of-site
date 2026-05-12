@@ -123,8 +123,8 @@
   --color-step-two: var(--color-primary);
   --color-step-three: var(--color-yellow);
 
-  --x-offset: 10;
-  --y-offset: 10;
+  --x-offset: 6;
+  --y-offset: 6;
 
   position: relative;
   aspect-ratio: 1;

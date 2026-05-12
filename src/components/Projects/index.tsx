@@ -63,6 +63,7 @@ export default function Projects() {
             {(() => {
               const project = projects.find(p => p.id === selectedProject);
               if (!project) return null;
+
               return (
                 <>
                   <div className={styles.modalHeader}>
@@ -114,11 +115,11 @@ export default function Projects() {
                           Visit Site →
                         </a>
                       )}
-                      {/* {project.github && (
+                      {project.github && (
                         <a href={project.github} target="_blank" rel="noopener noreferrer" className={styles.modalLink}>
                           View Code →
                         </a>
-                      )} */}
+                      )}
                     </div>
                   </div>
                 </>

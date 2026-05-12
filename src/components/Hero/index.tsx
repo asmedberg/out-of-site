@@ -1,4 +1,3 @@
-import ResponsiveImage from "./ResponsiveImage";
 import styles from "./hero.module.css";
 
 export default function Hero() {
@@ -36,9 +35,9 @@ export default function Hero() {
       </div>
 
       <div className={styles.heroImage}>
-        <ResponsiveImage>
+        <div className={styles.image}>
           <img src="/profile-outside.jpg" width="576" height="576" alt="It's me outside a coffee shop." />
-        </ResponsiveImage>
+        </div>
       </div>
     </section>
   );

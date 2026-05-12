@@ -4,6 +4,7 @@ import styles from "./projects.module.css";
 
 export default function Projects() {
   const [selectedProject, setSelectedProject] = useState<number | null>(null);
+  const project = projects.find(p => p.id === selectedProject);
 
   return (
     <>
@@ -60,71 +61,60 @@ export default function Projects() {
             <button className={styles.modalClose} onClick={() => setSelectedProject(null)}>
               ✕
             </button>
-            {(() => {
-              const project = projects.find(p => p.id === selectedProject);
-              if (!project) return null;
-
-              return (
-                <>
-                  <div className={styles.modalHeader}>
-                    <div className={styles.modalImage}>
-                      {project.video ? (
-                        <video
-                          src={project.video}
-                          className={styles.projectVideo}
-                          playsInline={true}
-                          autoPlay={true}
-                          loop={true}
-                          muted={true}
-                          controls={false}
-                        />
-                      ) : (
-                        <img src={project.thumbnail} className={styles.projectImage} alt="Project Thumbnail" />
-                      )}
-                    </div>
-                    <div>
-                      <h2 className={styles.modalTitle}>{project.title}</h2>
-                      <p className={styles.modalRole}>{project.role}</p>
-                    </div>
-                  </div>
-                  <div className={styles.modalBody}>
-                    <div className={styles.modalSection}>
-                      <h3>Overview</h3>
-                      <p>{project.description}</p>
-                    </div>
-                    <div className={styles.modalSection}>
-                      <h3>Challenge & Solution</h3>
-                      <p>{project.challenge}</p>
-                    </div>
-                    <div className={styles.modalSection}>
-                      <h3>Tech Stack</h3>
-                      <div className={styles.projectTags}>
-                        {project.tags.map((tag, i) => (
-                          <span key={i} className={styles.projectTag}>
-                            {tag}
-                          </span>
-                        ))}
-                      </div>
-                    </div>
-                    {project.isPrivate && (
-                      <p className={styles.ndaNote}>* Source code not available due to private repo</p>
-                    )}
-                    <div className={styles.modalLinks}>
-                      {project.url && (
-                        <a href={project.url} target="_blank" rel="noopener noreferrer" className={styles.modalLink}>
-                          Visit Site →
-                        </a>
-                      )}
-                      {project.github && (
-                        <a href={project.github} target="_blank" rel="noopener noreferrer" className={styles.modalLink}>
-                          View Code →
-                        </a>
-                      )}
-                    </div>
-                  </div>
-                </>
-              );
-            })()}
+            <div className={styles.modalHeader}>
+              <div className={styles.modalImage}>
+                {project?.video ? (
+                  <video
+                    src={project.video}
+                    className={styles.projectVideo}
+                    playsInline={true}
+                    autoPlay={true}
+                    loop={true}
+                    muted={true}
+                    controls={false}
+                  />
+                ) : (
+                  <img src={project?.thumbnail} className={styles.projectImage} alt="Project Thumbnail" />
+                )}
+              </div>
+              <div>
+                <h2 className={styles.modalTitle}>{project?.title}</h2>
+                <p className={styles.modalRole}>{project?.role}</p>
+              </div>
+            </div>
+            <div className={styles.modalBody}>
+              <div className={styles.modalSection}>
+                <h3>Overview</h3>
+                <p>{project?.description}</p>
+              </div>
+              <div className={styles.modalSection}>
+                <h3>Challenge & Solution</h3>
+                <p>{project?.challenge}</p>
+              </div>
+              <div className={styles.modalSection}>
+                <h3>Tech Stack</h3>
+                <div className={styles.projectTags}>
+                  {project?.tags.map((tag, i) => (
+                    <span key={i} className={styles.projectTag}>
+                      {tag}
+                    </span>
+                  ))}
+                </div>
+              </div>
+              {project?.isPrivate && <p className={styles.ndaNote}>* Source code not available due to private repo</p>}
+              <div className={styles.modalLinks}>
+                {project?.url && (
+                  <a href={project.url} target="_blank" rel="noopener noreferrer" className={styles.modalLink}>
+                    Visit Site →
+                  </a>
+                )}
+                {project?.github && (
+                  <a href={project.github} target="_blank" rel="noopener noreferrer" className={styles.modalLink}>
+                    View Code →
+                  </a>
+                )}
+              </div>
+            </div>
           </div>
         </div>
       )}

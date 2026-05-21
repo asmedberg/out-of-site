@@ -1,3 +1,4 @@
+"use client";
 import { useMousePos } from "../MousePosProvider";
 import styles from "./cursor.module.css";
 

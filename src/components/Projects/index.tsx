@@ -1,3 +1,4 @@
+"use client";
 import { useState } from "react";
 import { projects } from "../../lib/projects";
 import styles from "./projects.module.css";

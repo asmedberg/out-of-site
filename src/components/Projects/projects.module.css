@@ -86,6 +86,7 @@
 }
 
 .projectMedia {
+  position: relative;
   border-radius: 0.5rem 0.5rem 0 0;
   overflow: hidden;
   width: 100%;
@@ -235,6 +236,7 @@
 }
 
 .modalHeader > .modalImage {
+  position: relative;
   flex-basis: 40%;
 }
 

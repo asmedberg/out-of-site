@@ -1,6 +1,7 @@
 "use client";
 import { useState } from "react";
-import { projects } from "../../lib/projects";
+import Image from "next/image";
+import { projects } from "@/lib/projects";
 import styles from "./projects.module.css";
 
 export default function Projects() {
@@ -12,7 +13,7 @@ export default function Projects() {
       <section id="work" className={styles.projectsSection}>
         <div className={styles.projectsHeader}>
           <h2 className={styles.sectionTitle}>
-            <span className={styles.titleSlash}>//</span> Selected Work
+            <span className={styles.titleSlash}>{"//"}</span> Selected Work
           </h2>
         </div>
 
@@ -32,7 +33,7 @@ export default function Projects() {
                       controls={false}
                     />
                   ) : (
-                    <img src={project.thumbnail} className={styles.projectImage} alt="Project Thumbnail" />
+                    <Image src={project.thumbnail} alt="Project Thumbnail" fill sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" className={styles.projectImage} />
                   )}
                 </span>
                 <div className={styles.projectOverlay}>
@@ -75,7 +76,7 @@ export default function Projects() {
                     controls={false}
                   />
                 ) : (
-                  <img src={project?.thumbnail} className={styles.projectImage} alt="Project Thumbnail" />
+                  <Image src={project?.thumbnail ?? ""} alt="Project Thumbnail" fill sizes="(max-width: 768px) 100vw, 40vw" className={styles.projectImage} />
                 )}
               </div>
               <div>

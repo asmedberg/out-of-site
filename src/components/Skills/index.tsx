@@ -5,7 +5,7 @@ export default function Skills() {
   return (
     <section id="about" className={styles.skillsSection}>
       <h2 className={styles.sectionTitle}>
-        <span className={styles.titleSlash}>//</span> What I Work With
+        <span className={styles.titleSlash}>{"//"}</span> What I Work With
       </h2>
       <div className={styles.skillsGrid}>
         {skills.map((skillGroup, idx) => (

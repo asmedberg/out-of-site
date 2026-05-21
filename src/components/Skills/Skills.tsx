@@ -1,5 +1,5 @@
 import { skills } from "../../lib/skills";
-import styles from "./skills.module.css";
+import styles from "./Skills.module.css";
 
 export default function Skills() {
   return (

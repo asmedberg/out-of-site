@@ -1,6 +1,6 @@
 "use client";
 import { useMousePos } from "../MousePosProvider";
-import styles from "./cursor.module.css";
+import styles from "./Cursor.module.css";
 
 export default function Cursor() {
   const { x, y } = useMousePos();

@@ -1,4 +1,4 @@
-import styles from "./cta.module.css";
+import styles from "./CTA.module.css";
 
 export default function CTA() {
   return (

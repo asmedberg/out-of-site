@@ -1,3 +1,8 @@
+import { Analytics } from "@vercel/analytics/react";
+import MousePosProvider from "@/components/MousePosProvider";
+import Cursor from "@/components/Cursor";
+import Header from "@/components/Header";
+import Footer from "@/components/Footer";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./global.css";
 
@@ -18,7 +23,19 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${geistSans.variable} ${geistMono.variable}`}>
-      <body>{children}</body>
+      <body>
+        <MousePosProvider>
+          <div className="container">
+            <Cursor />
+            <div className="content">
+              <Header />
+              {children}
+              <Footer />
+            </div>
+          </div>
+        </MousePosProvider>
+        <Analytics />
+      </body>
     </html>
   );
 }

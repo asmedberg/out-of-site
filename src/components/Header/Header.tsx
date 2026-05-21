@@ -8,6 +8,7 @@ export default function Header() {
       </div>
       <nav className={styles.nav}>
         <a href="#work">Work</a>
+        <a href="#services">Services</a>
         <a href="#about">About</a>
         <a href="#contact">Contact</a>
       </nav>

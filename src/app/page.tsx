@@ -28,17 +28,6 @@ export default function Home() {
               See My Work
             </a>
           </div>
-          <div className={styles.socialLinks}>
-            <a href="https://github.com/asmedberg" target="_blank" rel="noopener noreferrer">
-              GitHub
-            </a>
-            <a href="https://www.linkedin.com/in/asmedberg/" target="_blank" rel="noopener noreferrer">
-              LinkedIn
-            </a>
-            <a href="https://codepen.io/iamsmed" target="_blank" rel="noopener noreferrer">
-              CodePen
-            </a>
-          </div>
         </div>
       </section>
       <Projects />

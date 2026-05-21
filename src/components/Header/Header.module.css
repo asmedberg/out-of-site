@@ -21,13 +21,29 @@
 }
 
 .nav a {
+  position: relative;
   color: white;
   text-decoration: none;
   transition: color 0.3s ease;
-}
 
-.nav a:hover {
-  color: var(--color-teal);
+  &::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -0.25rem;
+    width: 0;
+    height: 2px;
+    background: var(--color-teal);
+    transition: width 0.3s ease;
+  }
+
+  &:hover {
+    color: var(--color-teal);
+  }
+
+  &:hover::after {
+    width: 100%;
+  }
 }
 
 @media (max-width: 768px) {

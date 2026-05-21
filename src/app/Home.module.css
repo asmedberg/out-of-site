@@ -67,38 +67,6 @@
   background: color-mix(in srgb, var(--color-teal) 30%, transparent 70%);
 }
 
-.socialLinks {
-  display: flex;
-  gap: 1.5rem;
-}
-
-.socialLinks a {
-  position: relative;
-  color: #fff;
-  text-decoration: none;
-  font-size: 0.875rem;
-  transition: color 0.3s ease;
-}
-
-.socialLinks a::after {
-  content: "";
-  position: absolute;
-  bottom: -4px;
-  left: 0;
-  width: 0;
-  height: 2px;
-  background: var(--color-teal);
-  transition: width 0.3s ease;
-}
-
-.socialLinks a:hover {
-  color: var(--color-teal);
-}
-
-.socialLinks a:hover::after {
-  width: 100%;
-}
-
 @media (max-width: 768px) {
   .hero {
     grid-template-columns: 1fr;

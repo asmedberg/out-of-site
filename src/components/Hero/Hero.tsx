@@ -1,4 +1,5 @@
-import styles from "./hero.module.css";
+import Image from "next/image";
+import styles from "./Hero.module.css";
 
 export default function Hero() {
   return (
@@ -15,7 +16,7 @@ export default function Hero() {
         </p>
         <div className={styles.heroButtons}>
           <a href="mailto:asmedberg@gmail.com" className={styles.primaryButton}>
-            Let's Talk →
+            Let&apos;s Talk →
           </a>
           <a href="#work" className={styles.secondaryButton}>
             View Work
@@ -36,7 +37,14 @@ export default function Hero() {
 
       <div className={styles.heroImage}>
         <div className={styles.image}>
-          <img src="/profile-outside.jpg" width="576" height="576" alt="It's me outside a coffee shop." />
+          <Image
+            src="/profile-outside.jpg"
+            width="576"
+            height="576"
+            sizes="(max-width: 768px) 100vw, 576px"
+            loading="eager"
+            alt="It's me outside a coffee shop."
+          />
         </div>
       </div>
     </section>

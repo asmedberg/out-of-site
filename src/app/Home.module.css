@@ -103,19 +103,6 @@
 }
 
 /* Projects Section */
-/* .projectsHeader {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 2rem;
-  margin-bottom: 3rem;
-}
-
-.titleSlash {
-  color: var(--color-teal);
-} */
-
 .projectsList {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));

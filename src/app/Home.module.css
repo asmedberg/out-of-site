@@ -1,9 +1,13 @@
+.main {
+  display: flex;
+  flex-direction: column;
+  row-gap: 8rem;
+}
 /* Hero Section */
 .hero {
   display: flex;
   flex-direction: column;
   gap: 3rem;
-  margin-bottom: 8rem;
 }
 
 .heroTitle {
@@ -68,11 +72,47 @@
   background: color-mix(in srgb, var(--color-teal) 30%, transparent 70%);
 }
 
-/* Projects Section */
-.projectsSection {
-  margin-bottom: 8rem;
+/* Card Styles */
+.card {
+  border-radius: 1rem;
+  border: 1px solid color-mix(in srgb, var(--color-accent-light) 30%, transparent 70%);
+  background: color-mix(in srgb, var(--color-primary-dark) 70%, transparent 70%);
+  overflow: hidden;
+  cursor: pointer;
+  transition: all 0.3s ease;
 }
 
+.card:hover {
+  border-color: var(--color-teal);
+  box-shadow: 0 12px 24px color-mix(in srgb, var(--color-accent-light) 20%, transparent 80%);
+  transform: translateY(-8px);
+}
+
+.cardContent {
+  display: flex;
+  flex-direction: column;
+  row-gap: 1rem;
+  height: 100%;
+  padding: 1.5rem;
+}
+
+/* Tags */
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: auto;
+
+  > .tag {
+    padding: 0.25rem 0.75rem;
+    border-radius: 9999px;
+    border: 1px solid color-mix(in srgb, var(--color-teal-light), transparent 80%);
+    background: color-mix(in srgb, var(--color-accent-light) 20%, transparent 80%);
+    font-size: 0.85rem;
+  }
+}
+
+/* Projects Section */
 .projectsHeader {
   display: flex;
   align-items: center;
@@ -92,21 +132,6 @@
   gap: 2rem;
 }
 
-.projectCard {
-  border-radius: 1rem;
-  border: 1px solid color-mix(in srgb, var(--color-accent-light) 30%, transparent 70%);
-  background: color-mix(in srgb, var(--color-primary-dark) 70%, transparent 70%);
-  overflow: hidden;
-  cursor: pointer;
-  transition: all 0.3s ease;
-}
-
-.projectCard:hover {
-  border-color: var(--color-teal);
-  box-shadow: 0 12px 24px color-mix(in srgb, var(--color-accent-light) 20%, transparent 80%);
-  transform: translateY(-8px);
-}
-
 .projectThumbnail {
   position: relative;
   display: flex;
@@ -124,9 +149,26 @@
   transition: all 0.3s ease;
 }
 
-.projectCard:hover .projectIcon {
+.card:hover .projectIcon {
   opacity: 0.5;
   transform: scale(1.2);
+}
+
+.projectOverlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: color-mix(in srgb, var(--color-primary-dark), #000000bb);
+  font-weight: 600;
+  color: var(--color-teal);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.card:hover .projectOverlay {
+  opacity: 1;
 }
 
 .projectMedia {
@@ -149,23 +191,6 @@
   will-change: transform;
 }
 
-.projectOverlay {
-  position: absolute;
-  inset: 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: color-mix(in srgb, var(--color-primary-dark), #000000bb);
-  font-weight: 600;
-  color: var(--color-teal);
-  opacity: 0;
-  transition: opacity 0.3s ease;
-}
-
-.projectCard:hover .projectOverlay {
-  opacity: 1;
-}
-
 .projectInfo {
   padding: 1.5rem;
 }
@@ -183,18 +208,22 @@
   line-height: 1.6;
 }
 
-.projectTags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
+/* Services Section */
+.servicesList {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2rem;
 }
 
-.projectTag {
-  padding: 0.25rem 0.75rem;
-  border-radius: 9999px;
-  border: 1px solid color-mix(in srgb, var(--color-teal-light), transparent 80%);
-  background: color-mix(in srgb, var(--color-accent-light) 20%, transparent 80%);
-  font-size: 0.85rem;
+.servicesTitle {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--color-teal);
+}
+
+.servicesDescription {
+  font-size: 1.125rem;
+  text-wrap: pretty;
 }
 
 @media (max-width: 768px) {

@@ -1,6 +1,4 @@
 import Image from "next/image";
-import Skills from "@/components/Skills";
-import About from "@/components/About";
 import CTA from "@/components/CTA";
 import { projects } from "@/lib/projects";
 import styles from "./Home.module.css";
@@ -8,7 +6,7 @@ import Link from "next/link";
 
 export default function Home() {
   return (
-    <main>
+    <main className={styles.main}>
       {/* Hero Section */}
       <section className={styles.hero}>
         <div className={styles.heroText}>
@@ -33,8 +31,9 @@ export default function Home() {
           </div>
         </div>
       </section>
+
       {/* Select Work */}
-      <section id="work" className={styles.projectsSection}>
+      <section id="work">
         <div className={styles.projectsHeader}>
           <h2 className={styles.sectionTitle}>
             <span className={styles.titleSlash}>{"//"}</span> Selected Work
@@ -42,7 +41,7 @@ export default function Home() {
         </div>
         <div className={styles.projectsList}>
           {[projects[0], projects[2]].map(p => (
-            <div key={p.id} className={styles.projectCard}>
+            <div key={p.id} className={styles.card}>
               <div className={styles.projectThumbnail}>
                 <span className={styles.projectMedia}>
                   {p.video ? (
@@ -72,9 +71,9 @@ export default function Home() {
               <div className={styles.projectInfo}>
                 <h3 className={styles.projectTitle}>{p.title}</h3>
                 <p className={styles.projectDescription}>{p.description}</p>
-                <div className={styles.projectTags}>
+                <div className={styles.tags}>
                   {p.tags.map((tag, i) => (
-                    <span key={i} className={styles.projectTag}>
+                    <span key={i} className={styles.tag}>
                       {tag}
                     </span>
                   ))}
@@ -85,8 +84,60 @@ export default function Home() {
           <Link href="/work">See All Work →</Link>
         </div>
       </section>
-      <Skills />
-      <About />
+
+      {/* Services Section */}
+      <section id="services">
+        <div className={styles.servicesList}>
+          <div className={styles.card}>
+            <div className={styles.cardContent}>
+              <h3 className={styles.servicesTitle}>CMS-driven website</h3>
+              <p className={styles.servicesDescription}>
+                Fast, content-managed sites your client can update without touching code.
+              </p>
+              <div className={styles.tags}>
+                <span className={styles.tag}>Next.js</span>
+                <span className={styles.tag}>Sanity</span>
+              </div>
+            </div>
+          </div>
+
+          <div className={styles.card}>
+            <div className={styles.cardContent}>
+              <h3 className={styles.servicesTitle}>Web apps</h3>
+              <p className={styles.servicesDescription}>Custom tools, dashboards, and interactive applications.</p>
+              <div className={styles.tags}>
+                <span className={styles.tag}>React</span>
+                <span className={styles.tag}>Node.js</span>
+              </div>
+            </div>
+          </div>
+
+          <div className={styles.card}>
+            <div className={styles.cardContent}>
+              <h3 className={styles.servicesTitle}>E-commerce</h3>
+              <p className={styles.servicesDescription}>
+                Online stores built to convert. Custom storefronts or headless setups.
+              </p>
+              <div className={styles.tags}>
+                <span className={styles.tag}>Stripe</span>
+                <span className={styles.tag}>Shopify</span>
+              </div>
+            </div>
+          </div>
+
+          <div className={styles.card}>
+            <div className={styles.cardContent}>
+              <h3 className={styles.servicesTitle}>Full-stack development</h3>
+              <p className={styles.servicesDescription}>API designs, auth, integrations, and everything in between.</p>
+              <div className={styles.tags}>
+                <span className={styles.tag}>TypeScript</span>
+                <span className={styles.tag}>SQL</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <CTA />
     </main>
   );

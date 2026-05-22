@@ -2,7 +2,7 @@ export const projects = [
   {
     id: 1,
     title: "AV Rental Services",
-    slug: "/av-rental-services",
+    slug: "av-rental-services",
     category: "freelance",
     tags: ["Next.js", "Sanity.io", "CSS", "Netlify"],
     thumbnail: "https://ik.imagekit.io/dn26es5ww5/avrs-website-hero.png",
@@ -17,7 +17,7 @@ export const projects = [
   {
     id: 2,
     title: "Pixel Drift",
-    slug: "/pixel-drift",
+    slug: "pixel-drift",
     category: "freelance",
     tags: ["Next.js", "Socket.IO", "TouchDesigner", "Docker", "nginx"],
     thumbnail: "https://ik.imagekit.io/dn26es5ww5/wlf-still.jpg",
@@ -32,7 +32,7 @@ export const projects = [
   {
     id: 3,
     title: "Agency Site Rebuild",
-    slug: "/for-good-and-co",
+    slug: "for-good-and-co",
     category: "client",
     tags: ["Next.js", "Sanity.io", "CSS", "Figma"],
     thumbnail: "https://ik.imagekit.io/dn26es5ww5/fgco-screenshot.png?updatedAt=1759792486136",
@@ -45,7 +45,7 @@ export const projects = [
   {
     id: 4,
     title: "Mix Hunter",
-    slug: "/mix-hunter",
+    slug: "mix-hunter",
     category: "client",
     tags: ["TouchDesigner", "Python", "Audio Reactive", "OSC", "Installation"],
     thumbnail: "/mixhunter-start-screen.jpg",
@@ -57,7 +57,7 @@ export const projects = [
   {
     id: 5,
     title: "Documentary Release",
-    slug: "/waymakers",
+    slug: "waymakers",
     category: "client",
     tags: ["Next.js", "TailwindCSS", "Figma"],
     thumbnail: "https://ik.imagekit.io/dn26es5ww5/waymakers-hero.jpeg",
@@ -71,7 +71,7 @@ export const projects = [
   {
     id: 6,
     title: "Event Promotion",
-    slug: "/kp-nw-events",
+    slug: "kp-nw-events",
     category: "client",
     tags: ["Next.js", "CSS", "Figma"],
     thumbnail: "https://ik.imagekit.io/dn26es5ww5/kpnwevents/kpnwevents-hero.jpeg",
@@ -85,7 +85,7 @@ export const projects = [
   {
     id: 7,
     title: "Live Playout",
-    slug: "/riverhead-books",
+    slug: "riverhead-books",
     category: "client",
     tags: ["Next.js", "TailwindCSS", "Live Interaction", "Gamification"],
     thumbnail: "https://ik.imagekit.io/dn26es5ww5/riverheadbooks/riverhead-books-home.png",
@@ -97,3 +97,7 @@ export const projects = [
     isPrivate: true
   }
 ];
+
+export function getProjectBySlug(slug: string) {
+  return projects.find(p => p.slug === slug) ?? null;
+}

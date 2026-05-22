@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Card from "@/components/Card";
 import CTA from "@/components/CTA";
 import { projects } from "@/lib/projects";
 import styles from "./Home.module.css";
@@ -34,41 +35,35 @@ export default function Home() {
 
       {/* Select Work */}
       <section id="work">
-        <div className={styles.projectsHeader}>
-          <h2 className={styles.sectionTitle}>
-            <span className={styles.titleSlash}>{"//"}</span> Selected Work
-          </h2>
-        </div>
+        <h2 className={styles.sectionTitle}>
+          <span className={styles.titleSlash}>{"//"}</span>
+          <span>Selected Work</span>
+        </h2>
         <div className={styles.projectsList}>
           {[projects[0], projects[2]].map(p => (
-            <div key={p.id} className={styles.card}>
-              <div className={styles.projectThumbnail}>
-                <span className={styles.projectMedia}>
-                  {p.video ? (
-                    <video
-                      src={p.video}
-                      className={styles.projectVideo}
-                      playsInline={true}
-                      autoPlay={true}
-                      loop={true}
-                      muted={true}
-                      controls={false}
-                    />
-                  ) : (
-                    <Image
-                      src={p.thumbnail}
-                      alt="Project Thumbnail"
-                      fill
-                      sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-                      className={styles.projectImage}
-                    />
-                  )}
-                </span>
-                <div className={styles.projectOverlay}>
-                  <span>View Details</span>
-                </div>
-              </div>
-              <div className={styles.projectInfo}>
+            <Card key={p.id}>
+              <Card.Thumbnail>
+                {p.video ? (
+                  <video
+                    src={p.video}
+                    className={styles.projectVideo}
+                    playsInline={true}
+                    autoPlay={true}
+                    loop={true}
+                    muted={true}
+                    controls={false}
+                  />
+                ) : (
+                  <Image
+                    src={p.thumbnail}
+                    alt="Project Thumbnail"
+                    fill
+                    sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                    className={styles.projectImage}
+                  />
+                )}
+              </Card.Thumbnail>
+              <Card.Content>
                 <h3 className={styles.projectTitle}>{p.title}</h3>
                 <p className={styles.projectDescription}>{p.description}</p>
                 <div className={styles.tags}>
@@ -78,8 +73,8 @@ export default function Home() {
                     </span>
                   ))}
                 </div>
-              </div>
-            </div>
+              </Card.Content>
+            </Card>
           ))}
           <Link href="/work">See All Work →</Link>
         </div>
@@ -87,9 +82,13 @@ export default function Home() {
 
       {/* Services Section */}
       <section id="services">
+        <h2 className={styles.sectionTitle}>
+          <span className={styles.titleSlash}>{"//"}</span>
+          <span>Services</span>
+        </h2>
         <div className={styles.servicesList}>
-          <div className={styles.card}>
-            <div className={styles.cardContent}>
+          <Card>
+            <Card.Content>
               <h3 className={styles.servicesTitle}>CMS-driven website</h3>
               <p className={styles.servicesDescription}>
                 Fast, content-managed sites your client can update without touching code.
@@ -98,22 +97,22 @@ export default function Home() {
                 <span className={styles.tag}>Next.js</span>
                 <span className={styles.tag}>Sanity</span>
               </div>
-            </div>
-          </div>
+            </Card.Content>
+          </Card>
 
-          <div className={styles.card}>
-            <div className={styles.cardContent}>
+          <Card>
+            <Card.Content>
               <h3 className={styles.servicesTitle}>Web apps</h3>
               <p className={styles.servicesDescription}>Custom tools, dashboards, and interactive applications.</p>
               <div className={styles.tags}>
                 <span className={styles.tag}>React</span>
                 <span className={styles.tag}>Node.js</span>
               </div>
-            </div>
-          </div>
+            </Card.Content>
+          </Card>
 
-          <div className={styles.card}>
-            <div className={styles.cardContent}>
+          <Card>
+            <Card.Content>
               <h3 className={styles.servicesTitle}>E-commerce</h3>
               <p className={styles.servicesDescription}>
                 Online stores built to convert. Custom storefronts or headless setups.
@@ -122,19 +121,19 @@ export default function Home() {
                 <span className={styles.tag}>Stripe</span>
                 <span className={styles.tag}>Shopify</span>
               </div>
-            </div>
-          </div>
+            </Card.Content>
+          </Card>
 
-          <div className={styles.card}>
-            <div className={styles.cardContent}>
+          <Card>
+            <Card.Content>
               <h3 className={styles.servicesTitle}>Full-stack development</h3>
               <p className={styles.servicesDescription}>API designs, auth, integrations, and everything in between.</p>
               <div className={styles.tags}>
                 <span className={styles.tag}>TypeScript</span>
                 <span className={styles.tag}>SQL</span>
               </div>
-            </div>
-          </div>
+            </Card.Content>
+          </Card>
         </div>
       </section>
 

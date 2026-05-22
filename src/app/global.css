@@ -47,6 +47,15 @@ body {
   line-height: 1.5;
 }
 
+a {
+  color: var(--color-accent);
+  text-decoration: none;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
 .container {
   --color-start: color-mix(in srgb, var(--color-primary), #000 70%);
   --color-end: color-mix(in srgb, var(--color-primary), #000);

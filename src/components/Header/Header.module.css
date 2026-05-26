@@ -37,12 +37,19 @@
     transition: width 0.3s ease;
   }
 
-  &:hover {
+  &:hover,
+  &:focus {
     color: var(--color-teal);
+    text-decoration: none;
   }
 
-  &:hover::after {
+  &:hover::after,
+  &:focus::after {
     width: 100%;
+  }
+
+  &:focus-visible {
+    outline-color: var(--color-teal);
   }
 }
 

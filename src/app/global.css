@@ -26,6 +26,11 @@
   box-sizing: border-box;
 }
 
+*:focus-visible {
+  outline: 1px dotted var(--color-accent);
+  outline-offset: 0.25rem;
+}
+
 html {
   height: 100%;
 }
@@ -51,8 +56,48 @@ a {
   color: var(--color-accent);
   text-decoration: none;
 
-  &:hover {
+  &:hover,
+  &:focus {
     text-decoration: underline;
+  }
+}
+
+.primaryButton,
+.secondaryButton {
+  display: inline-block;
+  padding: 0.875rem 2rem;
+  border-radius: 0.5rem;
+  border: 2px solid;
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.primaryButton {
+  border-color: var(--color-accent);
+  background: var(--color-accent);
+
+  &:hover,
+  &:focus {
+    background: var(--color-accent-dark);
+    border-color: var(--color-accent-dark);
+    text-decoration: none;
+    transform: scale(1.05);
+  }
+}
+
+.secondaryButton {
+  border-color: var(--color-teal);
+
+  &:hover,
+  &:focus {
+    background: color-mix(in srgb, var(--color-teal) 30%, transparent 70%);
+    text-decoration: none;
+  }
+
+  &:focus-visible {
+    outline-color: var(--color-teal);
   }
 }
 

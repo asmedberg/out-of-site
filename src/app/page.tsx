@@ -1,6 +1,5 @@
 import Image from "next/image";
 import Card from "@/components/Card";
-import CTA from "@/components/CTA";
 import { projects } from "@/lib/projects";
 import styles from "./Home.module.css";
 import Link from "next/link";
@@ -23,10 +22,10 @@ export default function Home() {
             </p>
           </div>
           <div className={styles.heroButtons}>
-            <a href="mailto:asmedberg@gmail.com" className={styles.primaryButton}>
+            <a href="mailto:asmedberg@gmail.com" className="primaryButton">
               Start A Project →
             </a>
-            <a href="#work" className={styles.secondaryButton}>
+            <a href="#work" className="secondaryButton">
               See My Work
             </a>
           </div>
@@ -137,7 +136,49 @@ export default function Home() {
         </div>
       </section>
 
-      <CTA />
+      {/* Clients */}
+      <section id="clients">
+        <h2 className={styles.sectionTitle}>
+          <span className={styles.titleSlash}>{"//"}</span>
+          <span>Who I Work With</span>
+        </h2>
+        <div className={styles.clientsList}>
+          <Card>
+            <Card.Content>
+              <h3 className={styles.clientsItemTitle}>Small Businesses</h3>
+              <p className={styles.clientsItemDescription}>Local and regional brands.</p>
+            </Card.Content>
+          </Card>
+          <Card>
+            <Card.Content>
+              <h3 className={styles.clientsItemTitle}>Startups</h3>
+              <p className={styles.clientsItemDescription}>Early stage teams.</p>
+            </Card.Content>
+          </Card>
+          <Card>
+            <Card.Content>
+              <h3 className={styles.clientsItemTitle}>Nonprofits</h3>
+              <p className={styles.clientsItemDescription}>Mission driven orgs.</p>
+            </Card.Content>
+          </Card>
+          <Card>
+            <Card.Content>
+              <h3 className={styles.clientsItemTitle}>Agencies</h3>
+              <p className={styles.clientsItemDescription}>Dev support for overflow.</p>
+            </Card.Content>
+          </Card>
+        </div>
+      </section>
+
+      <section id="contact" className={styles.contactSection}>
+        <h2 className={styles.contactTitle}>Ready to build something?</h2>
+        <p className={styles.contactDescription}>
+          Tell me about your project and I&apos;ll get back to you within one business day.
+        </p>
+        <a href="mailto:asmedberg@gmail.com" className="primaryButton">
+          Get in Touch
+        </a>
+      </section>
     </main>
   );
 }

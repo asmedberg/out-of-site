@@ -41,37 +41,6 @@
   margin-bottom: 2rem;
 }
 
-.primaryButton,
-.secondaryButton {
-  display: inline-block;
-  padding: 0.875rem 2rem;
-  border-radius: 0.5rem;
-  border: 2px solid;
-  color: #fff;
-  font-weight: 600;
-  text-decoration: none;
-  transition: all 0.3s ease;
-}
-
-.primaryButton {
-  border-color: var(--color-accent);
-  background: var(--color-accent);
-}
-
-.primaryButton:hover {
-  background: var(--color-accent-dark);
-  border-color: var(--color-accent-dark);
-  transform: scale(1.05);
-}
-
-.secondaryButton {
-  border-color: var(--color-teal);
-}
-
-.secondaryButton:hover {
-  background: color-mix(in srgb, var(--color-teal) 30%, transparent 70%);
-}
-
 /* Sections */
 .sectionTitle {
   display: flex;
@@ -153,6 +122,46 @@
 .servicesDescription {
   font-size: 1.125rem;
   text-wrap: pretty;
+}
+
+/* Clients Section */
+.clientsList {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 2rem;
+
+  > div {
+    text-align: center;
+  }
+}
+
+.clientsItemTitle {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--color-teal);
+}
+
+.clientsListDescription {
+  text-wrap: pretty;
+}
+
+/* Contact Section */
+.contactSection {
+  margin-bottom: 6rem;
+  text-align: center;
+}
+
+.contactTitle {
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--color-teal);
+}
+
+.contactDescription {
+  margin-bottom: 2rem;
+  font-size: 1.25rem;
+  color: #ddd;
 }
 
 @media (max-width: 768px) {

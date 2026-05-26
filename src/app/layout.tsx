@@ -1,4 +1,5 @@
 import { Analytics } from "@vercel/analytics/react";
+import Link from "next/link";
 import MousePosProvider from "@/components/MousePosProvider";
 import Cursor from "@/components/Cursor";
 import Header from "@/components/Header";
@@ -28,7 +29,11 @@ export default function RootLayout({
           <div className="container">
             <Cursor />
             <div className="content">
-              <Header />
+              <Header>
+                <Link href="/" className="logo">
+                  out-of-<span className="logoAccent">site</span>
+                </Link>
+              </Header>
               {children}
               <Footer />
             </div>

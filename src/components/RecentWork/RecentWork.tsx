@@ -24,6 +24,11 @@ export default function RecentWork() {
             <div className={styles.workContent}>
               <h3 className={styles.workTitle}>{w.title}</h3>
               <p className={styles.workDescription}>{w.description}</p>
+              <p>
+                <a href={w.url} target="_blank" rel="noopener noreferrer">
+                  Visit Site {">>"}
+                </a>
+              </p>
               <Tags items={w.tags} />
             </div>
           </div>

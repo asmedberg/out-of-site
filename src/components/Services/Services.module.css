@@ -1,0 +1,49 @@
+.list {
+  margin-top: 4rem;
+  border-bottom: var(--page-border);
+}
+
+.service {
+  display: grid;
+  grid-template-columns: minmax(0px, 5fr) minmax(0px, 7fr);
+  align-items: start;
+  gap: 3rem;
+  padding: 2rem 0px;
+  border-top: var(--page-border);
+}
+
+.serviceName {
+  display: flex;
+  align-items: baseline;
+  gap: 1rem;
+  color: var(--color-primary);
+
+  > span {
+    font-size: 0.9rem;
+    color: var(--color-accent);
+  }
+
+  > h3 {
+    font-size: 1.75rem;
+    font-weight: 800;
+  }
+}
+
+.serviceDescription {
+  margin-bottom: 0.5rem;
+  font-size: 1.15rem;
+  line-height: 1.5;
+  text-wrap: pretty;
+}
+
+.serviceDetails {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.price {
+  font-weight: 700;
+  color: var(--color-accent);
+}

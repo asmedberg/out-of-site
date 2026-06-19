@@ -1,0 +1,19 @@
+import styles from "./Button.module.css";
+
+type ButtonProps = {
+  varient: "primary" | "secondary";
+  href: string;
+  size?: "small";
+  children: React.ReactNode;
+};
+
+export default function Button({ varient, href, size, children }: ButtonProps) {
+  return (
+    <a
+      href={href}
+      className={`${styles.button} ${varient === "primary" ? styles.primary : ""} ${varient === "secondary" ? styles.secondary : ""} ${size === "small" ? styles.small : ""}`.trim()}
+    >
+      {children}
+    </a>
+  );
+}

@@ -1,0 +1,28 @@
+.list {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border-top: var(--page-border);
+}
+
+.listItem {
+  padding: 2rem 1.5rem 0.5px;
+  border-left: var(--page-border);
+
+  &:first-child {
+    padding-left: 0;
+    border-left: none;
+  }
+
+  &:last-child {
+    padding-right: 0;
+  }
+}
+
+.listItemTitle {
+  font-size: 1.25rem;
+  color: var(--color-primary);
+}
+
+.listItemDescription {
+  text-wrap: pretty;
+}

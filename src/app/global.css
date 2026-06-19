@@ -1,23 +1,20 @@
 :root {
   /* Base colors */
-  --color-primary: #04518c;
-  --color-accent: #00a1d9;
-  --color-teal: #47d9bf;
-  --color-yellow: #f2d03b;
+  --color-green: #607456;
+  --color-tan: #eee0cc;
+  --color-clay: #ba6a4c;
+  --color-red: #7b2525;
 
-  /* Darker shades */
-  --color-primary-dark: color-mix(in srgb, var(--color-primary) 100%, #000 30%);
-  --color-accent-dark: color-mix(in srgb, var(--color-accent) 100%, #000 30%);
-  --color-teal-dark: color-mix(in srgb, var(--color-teal) 100%, #000 30%);
-  --color-yellow-dark: color-mix(in srgb, var(--color-yellow) 100%, #000 30%);
-
-  /* Lighter shades */
-  --color-primary-light: color-mix(in srgb, var(--color-primary) 100%, #fff 30%);
-  --color-accent-light: color-mix(in srgb, var(--color-accent) 100%, #fff 30%);
-  --color-teal-light: color-mix(in srgb, var(--color-teal) 100%, #fff 30%);
-  --color-yellow-light: color-mix(in srgb, var(--color-yellow) 100%, #fff 30%);
+  --color-primary: var(--color-green);
+  --color-primary-dark: color-mix(var(--color-primary) 70%, #000 30%);
+  --color-accent: var(--color-clay);
 
   --border-color: color-mix(in srgb, var(--color-accent-light) 20%, transparent 80%);
+
+  --page-background: color-mix(var(--color-tan) 40%, #fff 60%);
+  --page-width: 68rem;
+
+  --page-border: 1px solid rgba(0, 0, 0, 0.1);
 }
 
 * {
@@ -27,12 +24,12 @@
 }
 
 *:focus-visible {
-  outline: 1px dotted var(--color-accent-light);
+  outline: 1px dotted var(--color-accent);
   outline-offset: 0.25rem;
 }
 
 ::selection {
-  background-color: color-mix(in srgb, var(--color-yellow-light) 30%, transparent 70%);
+  background-color: color-mix(in srgb, var(--color-accent) 30%, transparent 70%);
 }
 
 html {
@@ -48,6 +45,7 @@ body {
 
 body {
   margin: 0;
+  background: var(--page-background);
   font-family:
     -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen", "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans",
     "Helvetica Neue", sans-serif;
@@ -55,6 +53,10 @@ body {
   -moz-osx-font-smoothing: grayscale;
   font-size: 1rem;
   line-height: 1.5;
+}
+
+main {
+  margin-top: 2.5rem;
 }
 
 a {
@@ -65,84 +67,4 @@ a {
   &:focus {
     text-decoration: underline;
   }
-}
-
-.primaryButton,
-.secondaryButton {
-  display: inline-block;
-  padding: 0.875rem 2rem;
-  border-radius: 0.5rem;
-  border: 2px solid;
-  color: #fff;
-  font-weight: 600;
-  text-decoration: none;
-  transition: all 0.3s ease;
-}
-
-.primaryButton {
-  border-color: var(--color-accent);
-  background: var(--color-accent);
-
-  &:hover,
-  &:focus {
-    background: var(--color-accent-dark);
-    border-color: var(--color-accent-dark);
-    text-decoration: none;
-    transform: scale(1.05);
-  }
-}
-
-.secondaryButton {
-  border-color: var(--color-teal);
-
-  &:hover,
-  &:focus {
-    background: color-mix(in srgb, var(--color-teal) 30%, transparent 70%);
-    text-decoration: none;
-  }
-
-  &:focus-visible {
-    outline-color: var(--color-teal);
-  }
-}
-
-.container {
-  --color-start: color-mix(in srgb, var(--color-primary), #000 70%);
-  --color-end: color-mix(in srgb, var(--color-primary), #000);
-
-  position: relative;
-  min-height: 100vh;
-  background: linear-gradient(135deg, var(--color-start) 0%, var(--color-end) 50%, var(--color-start) 100%);
-  color: white;
-  overflow-x: clip;
-}
-
-section {
-  scroll-margin-top: 5rem;
-}
-
-.content {
-  position: relative;
-  z-index: 10;
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 3rem 1.5rem;
-}
-
-.logo {
-  font-size: 1.5rem;
-  font-weight: 700;
-  letter-spacing: -0.025em;
-  color: #fff;
-  transition: transform 0.25s ease;
-
-  &:hover,
-  &:focus {
-    text-decoration: none;
-    transform: scale(115%);
-  }
-}
-
-.logoAccent {
-  color: var(--color-accent);
 }

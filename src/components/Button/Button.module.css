@@ -1,0 +1,51 @@
+.button {
+  --primary-color: var(--color-accent);
+  --primary-hover: color-mix(var(--primary-color) 90%, #000 10%);
+  --secondary-color: var(--color-primary);
+  --secondary-hover: var(--color-primary-dark);
+
+  position: relative;
+  display: inline-block;
+  padding: 0.75rem 1.25rem;
+  border-radius: 100rem;
+  border: 2px solid;
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+
+  &.small {
+    padding: 0.325rem 0.875rem;
+  }
+
+  &.primary {
+    border-color: var(--primary-color);
+    background-color: var(--primary-color);
+    color: #fff;
+
+    &:hover,
+    &:focus {
+      border-color: var(--primary-hover);
+      background-color: var(--primary-hover);
+    }
+  }
+
+  &.secondary {
+    border-color: var(--secondary-color);
+    background-color: transparent;
+    color: var(--secondary-color);
+
+    &:hover,
+    &:focus {
+      border-color: var(--secondary-hover);
+      background-color: color-mix(var(--secondary-hover) 25%, transparent 75%);
+      color: var(--secondary-hover);
+    }
+  }
+
+  &:hover,
+  &:focus {
+    transform: translateY(-0.15rem);
+    text-decoration: none;
+  }
+}

@@ -1,0 +1,20 @@
+.details {
+  padding-block: 1.5rem;
+  border-top: var(--page-border);
+
+  &:last-child {
+    border-bottom: var(--page-border);
+  }
+}
+
+.question {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--color-primary);
+  list-style: none;
+  cursor: pointer;
+}
+
+.answer {
+  text-wrap: pretty;
+}

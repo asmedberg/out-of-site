@@ -1,0 +1,57 @@
+.options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin-top: 4rem;
+}
+
+.option {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+
+  > p {
+    text-wrap: pretty;
+  }
+
+  &:first-child {
+    padding-right: 4rem;
+    border-right: var(--page-border);
+  }
+
+  &:last-child {
+    padding-left: 4rem;
+  }
+}
+
+.optionLabel {
+  font-size: 0.9rem;
+  font-weight: 300;
+  color: var(--color-accent);
+}
+
+.optionTitle {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.optionList {
+  list-style: none;
+
+  > li {
+    display: flex;
+    flex-flow: row nowrap;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  .marker {
+    color: var(--color-accent);
+  }
+}
+
+.optionPrice {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--color-accent);
+}

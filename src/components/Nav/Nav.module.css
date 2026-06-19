@@ -1,0 +1,40 @@
+.nav {
+  --link-color: var(--color-primary);
+}
+
+.list {
+  display: flex;
+  flex-flow: row nowrap;
+  align-items: center;
+  gap: 1.5rem;
+  list-style: none;
+}
+
+.link {
+  position: relative;
+  color: var(--link-color);
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.3s ease;
+
+  &::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -0.25rem;
+    width: 0;
+    height: 2px;
+    background: var(--link-color);
+    transition: width 0.3s ease;
+  }
+
+  &:hover,
+  &:focus {
+    text-decoration: none;
+  }
+
+  &:hover::after,
+  &:focus::after {
+    width: 100%;
+  }
+}

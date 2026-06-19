@@ -1,5 +1,5 @@
-import Section from "../Section";
-import Button from "../Button";
+import Section from "@/components/Section";
+import Button from "@/components/Button";
 import styles from "./Hero.module.css";
 
 export default function Hero() {

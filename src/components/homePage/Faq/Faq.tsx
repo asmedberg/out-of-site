@@ -1,4 +1,4 @@
-import Section from "../Section";
+import Section from "@/components/Section";
 import styles from "./Faq.module.css";
 
 export default function Faq() {

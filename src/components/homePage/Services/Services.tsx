@@ -1,5 +1,5 @@
-import Section from "../Section";
-import Tags from "../Tags";
+import Section from "@/components/Section";
+import Tags from "@/components/Tags";
 import styles from "./Services.module.css";
 
 export default function Services() {

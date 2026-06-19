@@ -1,10 +1,10 @@
-import Hero from "@/components/Hero";
-import Services from "@/components/Services";
-import Clients from "@/components/Clients";
-import Options from "@/components/Options";
-import RecentWork from "@/components/RecentWork";
-import Faq from "@/components/Faq/Faq";
-import Contact from "@/components/Contact";
+import Hero from "@/components/homePage/Hero";
+import Services from "@/components/homePage/Services";
+import Clients from "@/components/homePage/Clients";
+import Options from "@/components/homePage/Options";
+import RecentWork from "@/components/homePage/RecentWork";
+import Faq from "@/components/homePage/Faq";
+import Contact from "@/components/homePage/Contact";
 
 export default function Home() {
   return (

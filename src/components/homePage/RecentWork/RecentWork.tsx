@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { projects } from "@/lib/projects";
-import Section from "../Section";
-import Tags from "../Tags";
+import Section from "@/components/Section";
+import Tags from "@/components/Tags";
 import styles from "./RecentWork.module.css";
 
 export default function RecentWork() {

@@ -1,4 +1,4 @@
-import Section from "../Section";
+import Section from "@/components/Section";
 import styles from "./Options.module.css";
 
 export default function Options() {

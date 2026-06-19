@@ -1,4 +1,5 @@
 .section {
+  position: relative;
   padding-inline: 1rem;
   border-bottom: var(--page-border);
 

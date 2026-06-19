@@ -5,6 +5,7 @@ import styles from "./Hero.module.css";
 export default function Hero() {
   return (
     <Section id="hero" theme="tan">
+      <div className={styles.bgGrid} />
       <div className={styles.subtitle}>
         <Section.Label>Freelance Web Developer &ndash; Portland, OR </Section.Label>
         <p className={styles.available}>

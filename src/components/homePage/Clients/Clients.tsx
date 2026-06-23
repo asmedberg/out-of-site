@@ -14,7 +14,7 @@ export default function Clients() {
           </p>
         </div>
         <div className={styles.listItem}>
-          <h3 className={styles.listItemTitle}>Online shops</h3>
+          <h3 className={styles.listItemTitle}>Online Shops</h3>
           <p className={styles.listItemDescription}>Makers and brands selling direct to customers.</p>
         </div>
         <div className={styles.listItem}>

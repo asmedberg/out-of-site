@@ -24,14 +24,14 @@
 }
 
 .optionLabel {
+  font-family: var(--font-red-hat-mono);
   font-size: 0.9rem;
-  font-weight: 300;
+  font-weight: 500;
   color: var(--color-accent);
 }
 
 .optionTitle {
   font-size: 1.5rem;
-  font-weight: 700;
   color: var(--color-primary);
 }
 

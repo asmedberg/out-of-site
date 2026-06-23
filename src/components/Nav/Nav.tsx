@@ -26,7 +26,7 @@ export default function Nav() {
           </a>
         </li>
         <li className={styles.listItem}>
-          <Button varient="secondary" size="small" href="#contact">
+          <Button varient="primary" size="small" href="#contact">
             Contact
           </Button>
         </li>

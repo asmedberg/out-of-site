@@ -19,13 +19,13 @@
   color: var(--color-primary);
 
   > span {
+    font-family: var(--font-red-hat-mono);
     font-size: 0.9rem;
     color: var(--color-accent);
   }
 
   > h3 {
     font-size: 1.75rem;
-    font-weight: 800;
   }
 }
 

@@ -31,9 +31,11 @@
 }
 
 .label {
-  font-size: 0.85rem;
-  font-weight: 700;
+  font-family: var(--font-red-hat-mono);
+  font-size: 0.9rem;
+  font-weight: 500;
   line-height: 1;
+  letter-spacing: 0.05em;
   text-transform: uppercase;
   color: var(--color-accent);
 }
@@ -41,7 +43,6 @@
 .title {
   margin-bottom: 3rem;
   font-size: 4rem;
-  font-weight: 800;
   line-height: 1;
   text-wrap: balance;
   color: var(--color-primary);
@@ -53,4 +54,5 @@
 
 .desc {
   max-width: 56ch;
+  font-size: 1.25rem;
 }

@@ -1,7 +1,7 @@
 .title {
   margin-bottom: 1.5rem;
-  font-size: 4.5rem;
-  line-height: 1;
+  font-size: clamp(2.5rem, 8vw, 4.5rem);
+  line-height: 1.15;
   color: var(--color-primary);
 }
 
@@ -23,7 +23,9 @@
   padding: 0.125rem 0.5rem;
   border: var(--page-border);
   border-radius: 100px;
+  background: rgba(255, 255, 255, 0.35);
   font-size: 0.85rem;
+  white-space: nowrap;
 
   > .status {
     width: 0.4rem;
@@ -36,7 +38,8 @@
 .description {
   margin-bottom: 2rem;
   max-width: 48ch;
-  font-size: 1.25rem;
+  font-size: 1.125rem;
+  font-weight: 500;
   line-height: 1.5;
   text-wrap: pretty;
 
@@ -47,6 +50,7 @@
 
 .buttons {
   display: flex;
+  flex-flow: row wrap;
   gap: 1rem;
   margin-bottom: 2rem;
 }
@@ -67,4 +71,10 @@
     0 0,
     10px 10px;
   mask-image: linear-gradient(to top, transparent 60%, rgba(0, 0, 0, 0.6));
+}
+
+@media (min-width: 38rem) {
+  .description {
+    font-size: 1.375rem;
+  }
 }

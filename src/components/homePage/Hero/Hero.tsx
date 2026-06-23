@@ -7,7 +7,7 @@ export default function Hero() {
     <Section id="hero" theme="tan">
       <div className={styles.bgGrid} />
       <div className={styles.subtitle}>
-        <Section.Label>Freelance Web Developer &ndash; Portland, OR </Section.Label>
+        <Section.Label>Freelance Web Developer &ndash; Portland,&nbsp;OR</Section.Label>
         <p className={styles.available}>
           <span className={styles.status}>&nbsp;</span>Available for new projects
         </p>

@@ -13,10 +13,7 @@
 
   --page-background: color-mix(var(--color-tan) 40%, #fff 60%);
   --page-width: 68rem;
-
   --page-border: 1px solid rgba(0, 0, 0, 0.1);
-
-  --font-headings: var(--font-noto-sans);
 }
 
 * {

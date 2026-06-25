@@ -5,17 +5,18 @@
 
 .service {
   display: grid;
-  grid-template-columns: minmax(0px, 5fr) minmax(0px, 7fr);
+  grid-template-columns: 1fr;
   align-items: start;
-  gap: 3rem;
+  gap: 1.5rem 3rem;
   padding: 2rem 0px;
   border-top: var(--page-border);
 }
 
 .serviceName {
   display: flex;
+  flex-direction: column;
   align-items: baseline;
-  gap: 1rem;
+  gap: 0 1rem;
   color: var(--color-primary);
 
   > span {
@@ -25,25 +26,55 @@
   }
 
   > h3 {
-    font-size: 1.75rem;
+    font-size: 1.5rem;
   }
 }
 
 .serviceDescription {
   margin-bottom: 0.5rem;
-  font-size: 1.15rem;
+  font-size: 1rem;
   line-height: 1.5;
   text-wrap: pretty;
 }
 
 .serviceDetails {
   display: flex;
+  flex-direction: column;
   align-items: baseline;
   justify-content: space-between;
-  gap: 1rem;
+  gap: 0.5rem 1rem;
 }
 
 .price {
   font-weight: 700;
   color: var(--color-accent);
+  white-space: nowrap;
+}
+
+@media (min-width: 38rem) {
+  .serviceName > h3 {
+    font-size: 1.75rem;
+  }
+
+  .serviceDescription {
+    font-size: 1.15rem;
+  }
+
+  .serviceDetails {
+    flex-direction: row;
+  }
+}
+
+@media (min-width: 45rem) {
+  .service {
+    grid-template-columns: minmax(0px, 5fr) minmax(0px, 7fr);
+  }
+
+  .serviceName {
+    flex-direction: row;
+
+    > h3 {
+      font-size: 1.75rem;
+    }
+  }
 }

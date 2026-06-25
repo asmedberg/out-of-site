@@ -1,7 +1,8 @@
 .options {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  margin-top: 4rem;
+  grid-template-columns: 1fr;
+  gap: 4rem 0;
+  margin-top: 2rem;
 }
 
 .option {
@@ -11,15 +12,6 @@
 
   > p {
     text-wrap: pretty;
-  }
-
-  &:first-child {
-    padding-right: 4rem;
-    border-right: var(--page-border);
-  }
-
-  &:last-child {
-    padding-left: 4rem;
   }
 }
 
@@ -41,7 +33,7 @@
   > li {
     display: flex;
     flex-flow: row nowrap;
-    align-items: center;
+    align-items: flex-start;
     gap: 0.5rem;
   }
 
@@ -54,4 +46,34 @@
   font-size: 0.9rem;
   font-weight: 700;
   color: var(--color-accent);
+}
+
+@media (min-width: 42rem) {
+  .options {
+    grid-template-columns: 1fr 1fr;
+    margin-top: 4rem;
+  }
+
+  .option {
+    &:first-child {
+      padding-right: 2rem;
+      border-right: var(--page-border);
+    }
+
+    &:last-child {
+      padding-left: 2rem;
+    }
+  }
+}
+
+@media (min-width: 56rem) {
+  .option {
+    &:first-child {
+      padding-right: 4rem;
+    }
+
+    &:last-child {
+      padding-left: 4rem;
+    }
+  }
 }

@@ -12,7 +12,7 @@ export default function Options() {
       </Section.Desc>
       <div className={styles.options}>
         <div className={styles.option}>
-          <p className={styles.optionLabel}>A - Full takeover</p>
+          <p className={styles.optionLabel}>A - Full Takeover</p>
           <h3 className={styles.optionTitle}>I take it over completely.</h3>
           <p>
             I take ownership of your existing site end-to-end. I manage migration, audits, modernization, and hosting.
@@ -35,7 +35,7 @@ export default function Options() {
           <p className={styles.optionPrice}>Project + hosting from $50/mo</p>
         </div>
         <div className={styles.option}>
-          <p className={styles.optionLabel}>B - Hourly support</p>
+          <p className={styles.optionLabel}>B - Hourly Support</p>
           <h3 className={styles.optionTitle}>I work by the hour.</h3>
           <p>
             Already have a developer or a codebase? I work inside your existing project for features, fixes, and

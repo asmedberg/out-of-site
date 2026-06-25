@@ -14,7 +14,7 @@ export default function Services() {
         <div className={styles.service}>
           <div className={styles.serviceName}>
             <span>01</span>
-            <h3>Web design &amp; build</h3>
+            <h3>Web Design &amp; Build</h3>
           </div>
           <div>
             <p className={styles.serviceDescription}>
@@ -31,7 +31,7 @@ export default function Services() {
         <div className={styles.service}>
           <div className={styles.serviceName}>
             <span>02</span>
-            <h3>Content management</h3>
+            <h3>Content Management</h3>
           </div>
           <div>
             <p className={styles.serviceDescription}>
@@ -48,7 +48,7 @@ export default function Services() {
         <div className={styles.service}>
           <div className={styles.serviceName}>
             <span>03</span>
-            <h3>E-commerce</h3>
+            <h3>E-Commerce</h3>
           </div>
           <div>
             <p className={styles.serviceDescription}>
@@ -64,7 +64,7 @@ export default function Services() {
         <div className={styles.service}>
           <div className={styles.serviceName}>
             <span>04</span>
-            <h3>Hosting &amp; maintenance</h3>
+            <h3>Hosting &amp; Maintenance</h3>
           </div>
           <div>
             <p className={styles.serviceDescription}>

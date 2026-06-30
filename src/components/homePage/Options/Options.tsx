@@ -55,7 +55,7 @@ export default function Options() {
               <span>No long-term commitment</span>
             </li>
           </ul>
-          <p className={styles.optionPrice}>From $65/hr</p>
+          <p className={styles.optionPrice}>From $80/hr</p>
         </div>
       </div>
     </Section>

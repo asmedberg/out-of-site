@@ -39,7 +39,7 @@ export default function Services() {
               loop.
             </p>
             <div className={styles.serviceDetails}>
-              <Tags items={["Sanity.io", "Wordpress"]} />
+              <Tags items={["Sanity.io", "WordPress"]} />
               <div className={styles.price}>Built in</div>
             </div>
           </div>
@@ -71,7 +71,7 @@ export default function Services() {
               Hosting, backups, dependency updates, uptime monitoring, and fixes on an ongoing plan.
             </p>
             <div className={styles.serviceDetails}>
-              <Tags items={["Vercel", "Dreamhost", "GoDaddy"]} />
+              <Tags items={["Vercel", "DigitalOcean"]} />
               <div className={styles.price}>From $50/mo</div>
             </div>
           </div>

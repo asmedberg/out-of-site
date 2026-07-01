@@ -10,7 +10,7 @@ export default function RecentWork() {
       <Section.Label>Recent Work</Section.Label>
       <Section.Title>Recent client sites in production.</Section.Title>
       <div className={styles.list}>
-        {[projects[0], projects[2], projects[4]].map(w => (
+        {[projects[0], projects[2], projects[7]].map(w => (
           <div key={w.id} className={styles.work}>
             <div className={styles.workPreview}>
               <Image

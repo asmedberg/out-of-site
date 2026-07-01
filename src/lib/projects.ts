@@ -95,6 +95,19 @@ export const projects = [
       "A live playout site where viewers can chat and interact during the show. Includes a cheeky game relative to the event for visitors to play, as well as a page for past variety shows.",
     url: "https://riverheadbooksvarietyshow.com",
     isPrivate: true
+  },
+  {
+    id: 7,
+    title: "Chad Smith Creative",
+    slug: "chad-smith-creative",
+    category: "freelance",
+    tags: ["Next.js", "Sanity.io", "CSS", "Vercel"],
+    thumbnail: "https://ik.imagekit.io/dn26es5ww5/chad-smith-creative-thumbnail.png",
+    description: "Create a custom professional portfolio site",
+    role: "Developer",
+    challenge: "Build a site to showcase professional work that allows the client to add and update their own content.",
+    url: "https://chadsmithcreative.com",
+    isPrivate: true
   }
 ];
 

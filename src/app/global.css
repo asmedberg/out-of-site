@@ -1,29 +1,34 @@
 :root {
   /* Base colors */
-  --color-primary: #04518c;
-  --color-accent: #00a1d9;
-  --color-teal: #47d9bf;
-  --color-yellow: #f2d03b;
+  --color-green: #607456;
+  --color-tan: #eee0cc;
+  --color-clay: #ba6a4c;
+  --color-red: #7b2525;
 
-  /* Darker shades */
-  --color-primary-dark: color-mix(in srgb, var(--color-primary) 100%, #000 30%);
-  --color-accent-dark: color-mix(in srgb, var(--color-accent) 100%, #000 30%);
-  --color-teal-dark: color-mix(in srgb, var(--color-teal) 100%, #000 30%);
-  --color-yellow-dark: color-mix(in srgb, var(--color-yellow) 100%, #000 30%);
-
-  /* Lighter shades */
-  --color-primary-light: color-mix(in srgb, var(--color-primary) 100%, #fff 30%);
-  --color-accent-light: color-mix(in srgb, var(--color-accent) 100%, #fff 30%);
-  --color-teal-light: color-mix(in srgb, var(--color-teal) 100%, #fff 30%);
-  --color-yellow-light: color-mix(in srgb, var(--color-yellow) 100%, #fff 30%);
+  --color-primary: var(--color-green);
+  --color-primary-dark: color-mix(var(--color-primary) 70%, #000 30%);
+  --color-accent: var(--color-clay);
 
   --border-color: color-mix(in srgb, var(--color-accent-light) 20%, transparent 80%);
+
+  --page-background: color-mix(var(--color-tan) 40%, #fff 60%);
+  --page-width: 68rem;
+  --page-border: 1px solid rgba(0, 0, 0, 0.1);
 }
 
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+}
+
+*:focus-visible {
+  outline: 1px dotted var(--color-accent);
+  outline-offset: 0.25rem;
+}
+
+::selection {
+  background-color: color-mix(in srgb, var(--color-accent) 30%, transparent 70%);
 }
 
 html {
@@ -33,16 +38,39 @@ html {
 html,
 body {
   max-width: 100vw;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 body {
   margin: 0;
-  font-family:
-    -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen", "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans",
-    "Helvetica Neue", sans-serif;
+  background: var(--page-background);
+  font-family: var(--font-red-hat-text);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   font-size: 1rem;
   line-height: 1.5;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-red-hat-display);
+  font-weight: 900;
+}
+
+a {
+  color: var(--color-accent);
+  text-decoration: none;
+
+  &:hover,
+  &:focus {
+    text-decoration: underline;
+  }
+}
+
+code {
+  font-family: var(--font-red-hat-mono);
 }

@@ -1,16 +1,14 @@
 # out-of-site
 
-Personal portfolio site for Adam Smedberg — front end developer based in Portland, OR.
+Freelance web developer business site for Adam Smedberg — based in Portland, OR.
 
 Built with Next.js, TypeScript, and CSS Modules. Deployed on Vercel.
 
-## Features
+## Pages
 
-- Project showcase with freelance and client work
-- Skills section
-- About section
-- Custom cursor with mouse position tracking
-- Vercel Analytics
+- Home — Hero, Services, Clients, Options, Recent Work, FAQ, Contact
+- Work — project showcase grid
+- Work/[slug] — individual project detail pages
 
 ## Tech Stack
 

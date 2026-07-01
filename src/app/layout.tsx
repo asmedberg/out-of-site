@@ -1,13 +1,48 @@
-import { Geist, Geist_Mono } from "next/font/google";
+import { Analytics } from "@vercel/analytics/react";
+import Header from "@/components/Header";
+import Footer from "@/components/Footer";
+import { Red_Hat_Display, Red_Hat_Text, Red_Hat_Mono } from "next/font/google";
+import type { Metadata } from "next";
 import "./global.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+export const metadata: Metadata = {
+  metadataBase: new URL("https://out-of-site.com"),
+  title: {
+    default: "Out of Site — Freelance Web Developer, Portland OR",
+    template: "%s | Out of Site"
+  },
+  description:
+    "Freelance web developer based in Portland, OR. I build fast, polished websites and web apps for small businesses, startups, nonprofits, and agencies — so your business gets noticed, not your developer.",
+  authors: [{ name: "Adam Smedberg", url: "https://out-of-site.com" }],
+  creator: "Adam Smedberg",
+  openGraph: {
+    type: "website",
+    url: "https://out-of-site.com",
+    title: "Out of Site — Freelance Web Developer, Portland OR",
+    description: "I build fast, polished websites and web apps so your business gets noticed. Not your developer.",
+    siteName: "Out of Site"
+  },
+  robots: {
+    index: true,
+    follow: true
+  },
+  icons: {
+    icon: "/favicon.svg"
+  }
+};
+
+const redHatDisplay = Red_Hat_Display({
+  variable: "--font-red-hat-display",
   subsets: ["latin"]
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
+const redHatText = Red_Hat_Text({
+  variable: "--font-red-hat-text",
+  subsets: ["latin"]
+});
+
+const redHatMono = Red_Hat_Mono({
+  variable: "--font-red-hat-mono",
   subsets: ["latin"]
 });
 
@@ -17,8 +52,13 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${geistSans.variable} ${geistMono.variable}`}>
-      <body>{children}</body>
+    <html lang="en" className={`${redHatDisplay.variable} ${redHatText.variable} ${redHatMono.variable}`}>
+      <body>
+        <Header />
+        {children}
+        <Footer />
+        <Analytics />
+      </body>
     </html>
   );
 }

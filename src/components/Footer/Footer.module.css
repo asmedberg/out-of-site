@@ -1,6 +1,16 @@
 .footer {
-  padding: 2rem 0;
+  padding: 2rem 1rem;
+  background: var(--color-primary-dark);
   border-top: 1px solid var(--border-color);
-  text-align: center;
-  color: #999;
+  color: var(--color-primary);
+}
+
+.content {
+  display: flex;
+  flex-flow: row wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  width: 100%;
+  max-width: var(--page-width);
+  margin-inline: auto;
 }

@@ -37,14 +37,32 @@ export default function Nav() {
     return () => window.removeEventListener("resize", handleResize);
   }, [open]);
 
+  // closes menu on esc key
+  useEffect(() => {
+    if (!open) return;
+
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setOpen(false);
+    };
+
+    window.addEventListener("keydown", handleKeyDown);
+    return () => window.removeEventListener("keydown", handleKeyDown);
+  }, [open]);
+
   return (
     <nav className={styles.nav}>
-      <button onClick={() => setOpen(!open)} className={`${styles.button} ${open ? styles.open : ""}`.trim()}>
-        <span>&nbsp;</span>
-        <span>&nbsp;</span>
-        <span>&nbsp;</span>
+      <button
+        onClick={() => setOpen(!open)}
+        className={`${styles.button} ${open ? styles.open : ""}`.trim()}
+        aria-label={open ? "Close menu" : "Open menu"}
+        aria-expanded={open}
+        aria-controls="nav-menu"
+      >
+        <span aria-hidden="true">&nbsp;</span>
+        <span aria-hidden="true">&nbsp;</span>
+        <span aria-hidden="true">&nbsp;</span>
       </button>
-      <div className={`${styles.container} ${open ? styles.open : ""}`.trim()}>
+      <div id="nav-menu" className={`${styles.container} ${open ? styles.open : ""}`.trim()}>
         <ul className={styles.list}>
           <li className={styles.listItem}>
             <a href="#services" onClick={() => setOpen(false)} className={styles.link}>

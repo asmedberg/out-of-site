@@ -15,7 +15,7 @@ export default function RecentWork() {
             <div className={styles.workPreview}>
               <Image
                 src={w.thumbnail}
-                alt="Project Thumbnail"
+                alt={`Screenshot of the ${w.title} website homepage`}
                 fill
                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                 className={styles.image}
@@ -27,6 +27,7 @@ export default function RecentWork() {
               <p>
                 <a href={w.url} target="_blank" rel="noopener noreferrer">
                   Visit Site {">>"}
+                  <span className="hidden"> ({w.title}, opens in a new tab)</span>
                 </a>
               </p>
               <Tags items={w.tags} />

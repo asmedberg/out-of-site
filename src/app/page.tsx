@@ -8,7 +8,7 @@ import Contact from "@/components/homePage/Contact";
 
 export default function Home() {
   return (
-    <main>
+    <main id="main-content">
       <Hero />
       <Services />
       <Clients />

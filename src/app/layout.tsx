@@ -1,5 +1,6 @@
 import { Analytics } from "@vercel/analytics/react";
 import Header from "@/components/Header";
+import SkipLink from "@/components/SkipLink";
 import Footer from "@/components/Footer";
 import { Red_Hat_Display, Red_Hat_Text, Red_Hat_Mono } from "next/font/google";
 import type { Metadata } from "next";
@@ -54,6 +55,7 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${redHatDisplay.variable} ${redHatText.variable} ${redHatMono.variable}`}>
       <body>
+        <SkipLink />
         <Header />
         {children}
         <Footer />

@@ -1,6 +1,6 @@
 # out-of-site
 
-Freelance web developer business site for Adam Smedberg — based in Portland, OR.
+Independent web developer business site for Adam Smedberg — based in Portland, OR.
 
 Built with Next.js, TypeScript, and CSS Modules. Deployed on Vercel.
 

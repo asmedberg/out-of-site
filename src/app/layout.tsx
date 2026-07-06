@@ -8,17 +8,17 @@ import "./global.css";
 export const metadata: Metadata = {
   metadataBase: new URL("https://out-of-site.com"),
   title: {
-    default: "Out of Site — Freelance Web Developer, Portland OR",
+    default: "Out of Site — Independent Web Developer, Portland OR",
     template: "%s | Out of Site"
   },
   description:
-    "Freelance web developer based in Portland, OR. I build fast, polished websites and web apps for small businesses, startups, nonprofits, and agencies — so your business gets noticed, not your developer.",
+    "Independent web developer based in Portland, OR. I build fast, polished websites and web apps for small businesses, startups, nonprofits, and agencies — so your business gets noticed, not your developer.",
   authors: [{ name: "Adam Smedberg", url: "https://out-of-site.com" }],
   creator: "Adam Smedberg",
   openGraph: {
     type: "website",
     url: "https://out-of-site.com",
-    title: "Out of Site — Freelance Web Developer, Portland OR",
+    title: "Out of Site — Independent Web Developer, Portland OR",
     description: "I build fast, polished websites and web apps so your business gets noticed. Not your developer.",
     siteName: "Out of Site"
   },

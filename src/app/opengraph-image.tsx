@@ -10,10 +10,7 @@ async function loadFont(file: string) {
 }
 
 export default async function Image() {
-  const [bold, black] = await Promise.all([
-    loadFont("RedHatDisplay-Bold.ttf"),
-    loadFont("RedHatDisplay-Black.ttf")
-  ]);
+  const [bold, black] = await Promise.all([loadFont("RedHatDisplay-Bold.ttf"), loadFont("RedHatDisplay-Black.ttf")]);
 
   return new ImageResponse(
     <div
@@ -95,7 +92,7 @@ export default async function Image() {
           opacity: 0.7
         }}
       >
-        <span>Freelance Web Developer</span>
+        <span>Independent Web Developer</span>
         <span style={{ color: "#ba6a4c" }}>·</span>
         <span>Portland, OR</span>
       </div>
